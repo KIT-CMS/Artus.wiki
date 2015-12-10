@@ -13,32 +13,32 @@ by the user for the specific use-case, others are general and can be used as-is.
 
 Here is a list of the main components and their description:
 
-- Event Provider
+- **Event Provider**
 
 	Load the event data from a source ( file / network ) and hand the data contained in a c++ class to other
 	components for further processing.
 	Bases classes for loading from ROOT files ( Provider/interface/RootEventProvider.h ) and Kappa files 
 	( Provider/interface/KappaEventProvider.h ) exist and can be used to customize for a specific analysis.
   
-- Pipeline
+- **Pipeline**
 
 	A pipeline groups various filter settings and a specific set of consumers together. Only events which passed
 	all filters of a pipeline will also be handed to the consumer of the pipeline and, in turn show up in a histogram
 	etc.
 	A default Pipeline is provided and normally there is no customization needed.
   
-- Pipeline Runner
+- **Pipeline Runner**
 
 	A pipeline runner holds a set of pipelines and their configuration and passes all events provided by the event
 	provider to the pipeline. A default pipeline runner is provided and normally there is customization needed.
 
-- Global & Local Producer
+- **Global and Local Producer**
 
 	If you want to enrich the loaded event with addiotional information, you can do so with producers. 
 	Producers can either be executed once per event ( global producer ) or for each pipeline individually ( local
 	producer ).
 
-- Global & Local Filter
+- **Global and Local Filter**
 
 	In some cases, certain events should not show up in the final event collection. You can define your own filters
 	to drop events at any time during the processing. As with producers, you can define filters which run once per 
@@ -47,7 +47,7 @@ Here is a list of the main components and their description:
 	The outcome of the filter producer for events is stored in FilterResult class. The information in this class can 
 	later be used for easy cut flow information plots.
 
-- Consumer
+- **Consumer**
 
 	Consumers can only be part of a pipeline and they are only executed once all filters and producers have been run. 
 	They generate the output of the pipeline. This can either be histograms or other type of plots on a liste of n-tuples.
@@ -76,16 +76,16 @@ the transverse momentum into a histogram.
         ||
         \/
  [ CorrectionProducer (global) ]
-	||
-	||==============================||===============================
-        ||				||				||
-        \/				\/				\/
- < Pipeline High Pt >		< Pipeline Low Pt >		< Pipeline All Pt >
+	    ||
+	    ||==============================||==============================||
+        ||				                ||				                ||
+        \/			                	\/				                \/
+   < Pipeline High Pt >		  < Pipeline Low Pt >		    < Pipeline All Pt >
         ||                              ||                              ||
-        \/                              \/                              \/  
- [ FilterHighPt (local] ]        [ FilterHighPt (local) ]	[ ConsumerPlotPt (local) ]
-        ||                              ||                              
-        \/                              \/                              
- [ ConsumerPlotPt ]		[ ConsumerPlotPt ]
+        \/                              \/                              \/
+ [ FilterHighPt (local] ]   [ FilterHighPt (local) ]   [ ConsumerPlotPt (local) ]
+        ||                              ||
+        \/                              \/
+   [ ConsumerPlotPt ]		   [ ConsumerPlotPt ]
 ````
 
