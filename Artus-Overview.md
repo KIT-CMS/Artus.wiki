@@ -1,3 +1,12 @@
+An overview of the Artus framework is given in the publication [arXiv:1511.00852 [hep-ex]](http://arxiv.org/abs/1511.00852).
+
+![figures/artus_structure.png](figures/artus_structure.png)
+Structure of an Artus analysis. The input is read by an event provider. Within the pipelines the event content is analyzed by the processors. Consumers in local pipelines write results to a common output. All parts of the analysis are configurable.
+
+![figures/artus_pipeline.png](figures/artus_pipeline.png)
+Organization of processors in a pipeline. Producers and filters are run before the consumers. All processors can access the pipeline settings, the event content and the product. Only producers have write access to the product. Consumers can write results to the output file.
+
+
 # Introduction
 
 Artus is a framework for event-based data processing and analysis. It is written in C++ and uses python/json
