@@ -4,6 +4,7 @@ Processors (Producers, Filters or Consumers) are C++ classes that are derived fr
 - [ProducerBase](https://github.com/artus-analysis/Artus/blob/master/Core/interface/ProducerBase.h#L66-L83)
 - [FilterBase](https://github.com/artus-analysis/Artus/blob/master/Core/interface/FilterBase.h#L64-L91)
 - [ConsumerBase](https://github.com/artus-analysis/Artus/blob/master/Core/interface/ConsumerBase.h#L87-L132)
+
 These classes are templated (`TTypes`). These type defines the actual event, product and settings classes the modules are supposed to work on. Such a type is a key characteristic of a specialised analysis.
 
 1. Create the processor source files (have a look at existing producers/filters and create your own by copypaste+edit)
