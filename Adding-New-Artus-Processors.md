@@ -50,6 +50,9 @@ The task of consumers is to write out calculations to the (ROOT) output file. Th
 
 The first function is called only for events that survive all filters whereas the second function is called for all events. In the latter version, the result of all filters is passed as an argument to be evaluated in this function. In usual cases it only makes sense to implement one of these two functions in a single consumer.
 
+Consumers provide a function to save the output into the output file after all events are processed. These actions are implemented in the `Finish` function.
+- [`virtual void Finish(setting_type const& setting)`](https://github.com/artus-analysis/Artus/blob/master/Core/interface/ConsumerBase.h#L132)
+
 # Registration and creation of processors
 
 Every analysis needs a derived class of the [`FactoryBase`](https://github.com/artus-analysis/Artus/blob/master/Core/interface/FactoryBase.h) which maintains the instances of the the processors and does the matching between the processor names as they are specified in the Artus configuration and the actual instances.
@@ -72,3 +75,5 @@ In order to execute the processors they finally need to be configured in the JSO
 	]
 }
 ```
+
+Keep in mind, that the order of filters and producers is flexible but consumers are always executed after all filters and producers of a pipeline have been finished. Consumers cannot be added to the global pipeline.
