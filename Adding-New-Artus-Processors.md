@@ -64,9 +64,9 @@ Consumers provide a function to save the output into the output file after all e
 
 Every analysis needs a derived class of the [`FactoryBase`](https://github.com/artus-analysis/Artus/blob/master/Core/interface/FactoryBase.h) which maintains the instances of the the processors and does the matching between the processor names as they are specified in the Artus configuration and the actual instances.
 
-- [`virtual ProducerBaseUntemplated * createProducer(std::string const& id)`](https://github.com/artus-analysis/Artus/blob/master/Core/interface/FactoryBase.h#L32-L34)
-- [`virtual FilterBaseUntemplated * createFilter(std::string const& id)`](https://github.com/artus-analysis/Artus/blob/master/Core/interface/FactoryBase.h#L36-L38)
-- [`virtual ConsumerBaseUntemplated * createConsumer(std::string const& id)`](https://github.com/artus-analysis/Artus/blob/master/Core/interface/FactoryBase.h#L40-L45)
+- [`virtual ProducerBaseUntemplated* createProducer(std::string const& id)`](https://github.com/artus-analysis/Artus/blob/master/Core/interface/FactoryBase.h#L32-L34)
+- [`virtual FilterBaseUntemplated* createFilter(std::string const& id)`](https://github.com/artus-analysis/Artus/blob/master/Core/interface/FactoryBase.h#L36-L38)
+- [`virtual ConsumerBaseUntemplated* createConsumer(std::string const& id)`](https://github.com/artus-analysis/Artus/blob/master/Core/interface/FactoryBase.h#L40-L45)
 
 These functions are called once per processor configured in the Artus configuration, where the passed ID names differ. This means, that it is not possible to create two different processor instances in the same pipeline based on the same ID name. The convention is currently to choose the ID names the same as the class names.
 
