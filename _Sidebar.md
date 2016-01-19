@@ -9,6 +9,8 @@
 
 [**Artus/KappaAnalysis**](https://github.com/artus-analysis/Artus/wiki/Artus-KappaAnalysis)
 
+- [Example](https://github.com/artus-analysis/Artus/wiki/KappaAnalysis-Example)
+
 ***
 
 [**HarryPlotter**](https://github.com/artus-analysis/Artus/wiki/HarryPlotter-Overview)
