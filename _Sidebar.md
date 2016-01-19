@@ -7,6 +7,10 @@
 
 ***
 
+[**Artus/KappaAnalysis**](https://github.com/artus-analysis/Artus/wiki/Artus-KappaAnalysis)
+
+***
+
 [**HarryPlotter**](https://github.com/artus-analysis/Artus/wiki/HarryPlotter-Overview)
 
 - [HarryPlotter Examples](https://github.com/artus-analysis/Artus/wiki/HarryPlotter-Examples)
