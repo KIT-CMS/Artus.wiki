@@ -10,3 +10,10 @@ A simple JSON configuration is added by the commit [aca57239](https://github.com
 ```bash
 KappaAnalysisExample $CMSSW_BASE/src/Artus/KappaAnalysisExample/data/SimpleKappaExample.json
 ```
+
+You can have a look at the outputs by using the next two commands, for example.
+```bash
+harry.py -i output.root -f tight/ntuple loose/ntuple -x leadingMuonPt [--x-bins 30,0,150 --labels tight loose -m . --line-styles - --step true --x-errors false --y-errors true]
+harry.py -i output.root -f tight/muons loose/muons -x "object[0].p4.Pt()" [--x-bins 30,0,150 --labels tight loose -m . --line-styles - --step true --x-errors false --y-errors true]
+```
+[![plots/leadingMuonPt.png](plots/leadingMuonPt.png)](plots/leadingMuonPt.json)

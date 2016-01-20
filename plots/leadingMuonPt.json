@@ -1,0 +1,35 @@
+{
+    "files": [
+        "output.root"
+    ], 
+    "folders": [
+        "tight/ntuple", 
+        "loose/ntuple"
+    ], 
+    "labels": [
+        "tight", 
+        "loose"
+    ], 
+    "line_styles": [
+        "-"
+    ], 
+    "markers": [
+        "."
+    ], 
+    "output_dir": "Artus/Core/doc/wiki/plots", 
+    "step": [
+        true
+    ], 
+    "x_bins": [
+        "30,0,150"
+    ], 
+    "x_errors": [
+        false
+    ], 
+    "x_expressions": [
+        "leadingMuonPt"
+    ], 
+    "y_errors": [
+        true
+    ]
+}
