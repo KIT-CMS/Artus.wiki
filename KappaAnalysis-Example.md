@@ -21,3 +21,8 @@ harry.py -i output.root -f tight/muons loose/muons -x "object[0].p4.Pt()" [--x-b
 ## Step 3 - Derive custom event, product and settings classes
 
 In order to be able to write custom processors on top of what the Artus core and Artus/KappaAnalysis provide, custom classes have to be drived from [EventBase](https://github.com/artus-analysis/Artus/blob/master/Core/interface/EventBase.h)/[KappaEvent](https://github.com/artus-analysis/Artus/blob/master/KappaAnalysis/interface/KappaEvent.h), [ProductBase](https://github.com/artus-analysis/Artus/blob/master/Core/interface/ProductBase.h)/[KappaProduct](https://github.com/artus-analysis/Artus/blob/master/KappaAnalysis/interface/KappaProduct.h) and [SettingsBase](https://github.com/artus-analysis/Artus/blob/master/Configuration/interface/SettingsBase.h)/[KappaSettings](https://github.com/artus-analysis/Artus/blob/master/KappaAnalysis/interface/KappaSettings.h). The new classes provided in commit [d5a5845b](https://github.com/artus-analysis/Artus/commit/d5a5845bc2dbb4f80e547c3cb952672827b484c7) are then collected in a class named KappaExampleTypes, which is then the template type for all custom processors and some other classes in the analysis-specific code. Furthermore, possible new processors are maintained by a newly created Factory, the KappaExampleFactory.
+
+The executable is changed so that it now uses the new classes that are derived from the KappaAnalysis versions. This means, that the analysis at this stage can be executed with the same configuration as before.
+```bash
+KappaAnalysisExample $CMSSW_BASE/src/Artus/KappaAnalysisExample/data/SimpleKappaExample.json
+```
