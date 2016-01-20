@@ -27,3 +27,20 @@ The executable is changed so that it now uses the new classes that are derived f
 ## Step 4 - Add custom processors
 
 New processors are added by the commit [948ca8cd](https://github.com/artus-analysis/Artus/commit/948ca8cd9402ede53688338a46635670677753e6). A `DiMuonSystemProducer` is added which fills the member of the product `product.m_diMuonSystem`. Two filters are added: `DiMuonMassFilter`, which reads the tag `DiMuonMassLowerCut` from the configuration and selects events above this di-muon mass cut, and `ChargeFilter`, which selects either opposite- or same-sign charged muons depending on the setting `OSMuons`. A  `DiMuonMassConsumer` is added, which fills a histogram of di-muon mass values. Similarly, the producer adds the possibility to write the di-muon system quantities to the ntuple written by the `KappaLambdaNtupleConsumer`. Then all new processors are registered in the factory.
+
+## Step 5 - Add a more advanced JSON configuration making use of the custom processors
+
+A new configuration based on the simple example from step 2 is provided by the commit [2a4987f1](https://github.com/artus-analysis/Artus/commit/2a4987f1bf5e5a69633d7e8b883883739c9cb8f3). It enables all new processors and sets meaningful values to the settings.
+```bash
+diff $CMSSW_BASE/src/Artus/KappaAnalysisExample/data/SimpleKappaExample.json $CMSSW_BASE/src/Artus/KappaAnalysisExample/data/KappaExampleWithCustomProcessors.json
+```
+To execute the new configuration, use the following command.
+```bash
+KappaAnalysisExample $CMSSW_BASE/src/Artus/KappaAnalysisExample/data/KappaExampleWithCustomProcessors.json
+```
+You can have a look at the outputs, especially the newly computed di-muon mass, by using the next two commands, for example.
+```bash
+harry.py -i output.root -f tight loose -x diMuonMass [--x-bins 30,60,120 --labels tight loose -m . --line-styles - --step true --x-errors false --y-errors true]
+harry.py -i output.root -f tight/ntuple loose/ntuple -x diMuonMass [--x-bins 30,60,120 --labels tight loose -m . --line-styles - --step true --x-errors false --y-errors true]
+```
+[![plots/diMuonMass.png](plots/diMuonMass.png)](plots/diMuonMass.json)
