@@ -26,3 +26,7 @@ The executable is changed so that it now uses the new classes that are derived f
 ```bash
 KappaAnalysisExample $CMSSW_BASE/src/Artus/KappaAnalysisExample/data/SimpleKappaExample.json
 ```
+
+## Step 4 - Add custom processors
+
+New processors are added by the commit [948ca8cd](https://github.com/artus-analysis/Artus/commit/948ca8cd9402ede53688338a46635670677753e6). A `DiMuonSystemProducer` is added which fills the member of the product `product.m_diMuonSystem`. Two filters are added: `DiMuonMassFilter`, which reads the tag `DiMuonMassLowerCut` from the configuration and selects events above this di-muon mass cut, and `ChargeFilter`, which selects either opposite- or same-sign charged muons depending on the setting `OSMuons`. A  `DiMuonMassConsumer` is added, which fills a histogram of di-muon mass values.
