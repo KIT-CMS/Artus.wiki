@@ -5,3 +5,7 @@ First you need to make sure to have write access via ssh/scp to a webspace. CERN
 This functionallity is configured by a set of environment variables or via the `--www-...` arguments of HarryPlotter. The defaults defined in [ini_harry_cmssw.sh](https://github.com/artus-analysis/Artus/blob/master/HarryPlotter/scripts/ini_harry_cmssw.sh) should already work for most users.
 
 The functionallity is used via the `--www` argument of HarryPlotter. The link to the created gallery is printed after all files are copied.
+
+**Note**: If your CERN username is different from the username in your working environment (NAF, RWTH, EKP...), then you need to set the variable HARRY_REMOTE_USER to be your CERN user name:
+`export $HARRY_REMOTE_USER = your-cern-username`.
+Do it before running the [ini_KITHiggsToTauTauAnalysis.sh](https://github.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/blob/master/scripts/ini_KITHiggsToTauTauAnalysis.sh) script to setup your working environment.
