@@ -5,7 +5,7 @@
 - [Adding New Artus Processors](https://github.com/artus-analysis/Artus/wiki/Adding-New-Artus-Processors)
 - [Adding New Quantities to the Output NTuple](https://github.com/artus-analysis/Artus/wiki/Adding-New-Quantities-to-the-Artus-Output-%28LambdaNtupleConsumer%29)
 
-# [Artus/KappaAnalysis](https://github.com/artus-analysis/Artus/wiki/Artus-KappaAnalysis)
+# [KappaAnalysis](https://github.com/artus-analysis/Artus/wiki/Artus-KappaAnalysis)
 
 - [Example](https://github.com/artus-analysis/Artus/wiki/KappaAnalysis-Example)
 
