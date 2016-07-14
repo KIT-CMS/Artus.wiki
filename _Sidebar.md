@@ -11,6 +11,6 @@
 
 # [HarryPlotter](https://github.com/artus-analysis/Artus/wiki/HarryPlotter-Overview)
 
-- [HarryPlotter Examples](https://github.com/artus-analysis/Artus/wiki/HarryPlotter-Examples)
 - [Adding New HarryPlotter Modules](https://github.com/artus-analysis/Artus/wiki/Adding-New-HarryPlotter-Modules)
 - [Web Plotting](https://github.com/artus-analysis/Artus/wiki/Web-Plotting)
+- [HarryPlotter Tutorial](https://github.com/artus-analysis/Artus/wiki/HarryPlotter-Tutorial)
