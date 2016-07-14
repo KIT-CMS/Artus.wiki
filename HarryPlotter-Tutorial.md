@@ -5,8 +5,10 @@
 For testing purposes, there is a script to fill a TTree in a ROOT file with Gaussian random numbers.
 ```bash
 generateCorrelatedGaussians.py
+generateCorrelatedGaussians.py -t gaussians1 gaussians2 gaussians3 -o gaussians3.root
+generateCorrelatedGaussians.py -n-events 100 -o gaussians100.root
 ```
-Execute it to get an example file for plotting. This tutorial is based on the output of this file (`gaussians.root`).
+Execute it to get an example file for plotting. This tutorial is based on the output of these commands (`gaussians.root`, `gaussians3.root` and `gaussians100.root`).
 
 ## Inspect ROOT files
 
