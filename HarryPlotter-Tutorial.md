@@ -70,7 +70,7 @@ The default input module of HarryPlotter (`InputRoot`) is able to read in data f
 	```
 	[![plots/histogram_2d.png](plots/histogram_2d.png)](plots/histogram_2d.json)
 
-### Fill two histograms from diffent inputs
+### Fill multiple histograms from diffent inputs
 
 * #### Different files
 	```bash
