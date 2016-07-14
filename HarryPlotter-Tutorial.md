@@ -34,6 +34,7 @@ There are several ways to inspect the contend of a ROOT file. This works for arb
 	```bash
 	print_trees.py gaussians.root
 	```
+	The size of the output corresponds to the size of the trees. Therefore this script is rather recommended for small trees.
 
 * Print binning of all histograms in a ROOT file
 	```bash
