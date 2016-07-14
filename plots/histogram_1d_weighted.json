@@ -1,0 +1,18 @@
+{
+    "filename": "histogram_1d_weighted", 
+    "files": [
+        "gaussians3.root"
+    ], 
+    "folders": [
+        "gaussians1"
+    ], 
+    "plot_modules": [
+        "PlotRoot"
+    ], 
+    "weights": [
+        "var1"
+    ], 
+    "x_expressions": [
+        "var0"
+    ]
+}
