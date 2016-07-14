@@ -84,7 +84,7 @@ The default input module of HarryPlotter (`InputRoot`) is able to read in data f
 	```
 	[![plots/histogram_2d_weighted.png](plots/histogram_2d_weighted.png)](plots/histogram_2d_weighted.json)
 
-### The full functionallity of `TTree.Draw`
+### The full functionallity of TTree.Draw
 
 The functionallity of the InputRoot module of HarryPlotter is completely based on the very versatile functions [TChain.Add](https://root.cern.ch/doc/master/classTChain.html#a78a896924ac6c7d3691b7e013bcbfb1c) and [TTree.Draw](https://root.cern.ch/doc/master/classTTree.html#a73450649dc6e54b5b94516c468523e45) in ROOT. First the input tree is filled with calls of
 ```
@@ -104,6 +104,22 @@ Reading from ntuple gaussians3.root/gaussians1 ...
 ROOT.TTree.Draw("var0>>histogram_1b95afa2adc1683092da6ef154c4bbdf(25,,)", "1.0", " GOFF")
 ```
 
+* #### Plotting formulas evaluated with tree variables
+	The syntax of formulas is described in the [documenation of the TFormula class](https://root.cern.ch/doc/master/classTFormula.html).
+	```bash
+	harry.py -i gaussians3.root -f gaussians1 -x "abs((var0+var1) * var2)"
+	harry.py -i gaussians3.root -f gaussians1 -x "(Entry$ % 2) * var0"
+	```
+	[![plots/histogram_formula_1.png](plots/histogram_formula_1.png)](plots/histogram_formula_1.json)
+	[![plots/histogram_formula_2.png](plots/histogram_formula_2.png)](plots/histogram_formula_2.json)
+
+* #### Cuts/Selections
+	```bash
+	harry.py -i gaussians3.root -f gaussians1 -x var0 -y var1 -w "(var0 < 5) * (var1 > -20)"
+	harry.py -i gaussians3.root -f gaussians1 -x var0 -w "Entry$ < 100"
+	```
+	[![plots/histogram_selection_1.png](plots/histogram_selection_1.png)](plots/histogram_selection_1.json)
+	[![plots/histogram_selection_2.png](plots/histogram_selection_2.png)](plots/histogram_selection_2.json)
 
 
 ### Fill multiple histograms from diffent inputs

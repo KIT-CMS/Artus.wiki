@@ -1,0 +1,18 @@
+{
+    "filename": "histogram_selection_2", 
+    "files": [
+        "gaussians3.root"
+    ], 
+    "folders": [
+        "gaussians1"
+    ], 
+    "plot_modules": [
+        "PlotRoot"
+    ], 
+    "weights": [
+        "Entry$ < 100"
+    ], 
+    "x_expressions": [
+        "var0"
+    ]
+}

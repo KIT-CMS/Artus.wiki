@@ -1,0 +1,15 @@
+{
+    "filename": "histogram_formula_1", 
+    "files": [
+        "gaussians3.root"
+    ], 
+    "folders": [
+        "gaussians1"
+    ], 
+    "plot_modules": [
+        "PlotRoot"
+    ], 
+    "x_expressions": [
+        "abs((var0+var1) * var2)"
+    ]
+}
