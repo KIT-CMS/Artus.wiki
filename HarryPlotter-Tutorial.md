@@ -26,9 +26,9 @@ There are several ways to inspect the contend of a ROOT file. This works for arb
 	This script is in many cases the fastest option to see what objects a ROOT file contains. By using the debug logging option, the `TObject.Print` functions are called.
 
 * Print numbers of entries of all trees in a ROOT file
-```bash
-get_entries.py gaussians.root
-```
+	```bash
+	get_entries.py gaussians.root
+	```
 
 * Print contents of all trees in a ROOT file
 	```bash
