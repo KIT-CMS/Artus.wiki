@@ -1,6 +1,6 @@
 # Preparation
 
-## Create testing ROOT file
+## Create ROOT files for testing purposes
 
 For testing purposes, there is a script to fill a TTree in a ROOT file with Gaussian random numbers.
 ```bash
@@ -47,6 +47,8 @@ There are several ways to inspect the contend of a ROOT file. This works for arb
 Similar tools can be easily added. Get inspired by looking at the code of these scripts.
 
 # Plotting
+
+*The examples here are based on the testing files generated [above](https://github.com/artus-analysis/Artus/wiki/HarryPlotter-Tutorial#create-testing-root-file).*
 
 ## Trees as input
 
