@@ -43,3 +43,9 @@ There are several ways to inspect the contend of a ROOT file. This works for arb
 	*This does not give an output for the file `gaussians.root`, because it does not contain any histogram.*
 
 Similar tools can be easily added. Get inspired by looking at the code of these scripts.
+
+# Plotting
+
+## Trees as input
+
+*In this section, all plots are done with the PlotRoot backend with the additional option `--plot-modules PlotRoot`.*
