@@ -70,6 +70,25 @@ The default input module of HarryPlotter (`InputRoot`) is able to read in data f
 	```
 	[![plots/histogram_2d.png](plots/histogram_2d.png)](plots/histogram_2d.json)
 
+### Weighted histograms
+
+* #### 1D
+	```bash
+	harry.py -i gaussians3.root -f gaussians1 -x var0 -w var1
+	```
+	[![plots/histogram_1d_weighted.png](plots/histogram_1d_weighted.png)](plots/histogram_1d_weighted.json)
+
+* #### 2D
+	```bash
+	harry.py -i gaussians3.root -f gaussians1 -x var0 -y var1 -w var2
+	```
+	[![plots/histogram_2d_weighted.png](plots/histogram_2d_weighted.png)](plots/histogram_2d_weighted.json)
+
+### The full functionallity of `TTree.Draw`
+
+
+
+
 ### Fill multiple histograms from diffent inputs
 
 * #### Different files
@@ -89,17 +108,3 @@ The default input module of HarryPlotter (`InputRoot`) is able to read in data f
 	harry.py -i gaussians3.root -f gaussians1 -x var0 var1
 	```
 	[![plots/histograms_2branches.png](plots/histograms_2branches.png)](plots/histograms_2branches.json)
-
-### Weighted histograms
-
-* #### 1D
-	```bash
-	harry.py -i gaussians3.root -f gaussians1 -x var0 -w var1
-	```
-	[![plots/histogram_1d_weighted.png](plots/histogram_1d_weighted.png)](plots/histogram_1d_weighted.json)
-
-* #### 2D
-	```bash
-	harry.py -i gaussians3.root -f gaussians1 -x var0 -y var1 -w var2
-	```
-	[![plots/histogram_2d_weighted.png](plots/histogram_2d_weighted.png)](plots/histogram_2d_weighted.json)
