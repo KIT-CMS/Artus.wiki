@@ -1,0 +1,18 @@
+{
+    "filename": "histogram_2d", 
+    "files": [
+        "gaussians3.root"
+    ], 
+    "folders": [
+        "gaussians1"
+    ], 
+    "plot_modules": [
+        "PlotRoot"
+    ], 
+    "x_expressions": [
+        "var0"
+    ], 
+    "y_expressions": [
+        "var2"
+    ]
+}

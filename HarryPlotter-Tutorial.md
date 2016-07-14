@@ -6,7 +6,7 @@ For testing purposes, there is a script to fill a TTree in a ROOT file with Gaus
 ```bash
 generateCorrelatedGaussians.py
 generateCorrelatedGaussians.py -t gaussians1 gaussians2 gaussians3 -o gaussians3.root
-generateCorrelatedGaussians.py --n-events 100 -o gaussians100.root
+generateCorrelatedGaussians.py --n-events 1000 -o gaussians1000.root
 ```
 Execute it to get an example file for plotting. This tutorial is based on the output of these commands (`gaussians.root`, `gaussians3.root` and `gaussians100.root`).
 
@@ -56,11 +56,36 @@ The default input module of HarryPlotter (`InputRoot`) is able to read in data f
 
 *In this section, all plots are done with the PlotRoot backend with the additional option `--plot-modules PlotRoot`.*
 
-### Fill a histogram with the values of a single branch
+### Fill a histogram with the values of a single branches
 
-```bash
-harry.py --plot-modules PlotRoot -i gaussians3.root -f gaussians1 -x var0
-```
-[![plots/var0.png](plots/var0.png)](plots/var0.json)
+* #### 1D
+	```bash
+	harry.py -i gaussians3.root -f gaussians1 -x var0
+	```
+	[![plots/histogram_1d.png](plots/histogram_1d.png)](plots/histogram_1d.json)
 
+* #### 2D
+	```bash
+	harry.py -i gaussians3.root -f gaussians1 -x var0 -y var1
+	```
+	[![plots/histogram_2d.png](plots/histogram_2d.png)](plots/histogram_2d.json)
 
+### Fill two histograms from diffent inputs
+
+* #### Different files
+	```bash
+	harry.py -i gaussians.root gaussians1000.root -f gaussians -x var0
+	```
+	[![plots/histograms_2files.png](plots/histograms_2files.png)](plots/histograms_2files.json)
+
+* #### Different trees
+	```bash
+	harry.py -i gaussians3.root -f gaussians1 gaussians2 -x var0
+	```
+	[![plots/histograms_2trees.png](plots/histograms_2trees.png)](plots/histograms_2trees.json)
+
+* #### Different branches
+	```bash
+	harry.py -i gaussians3.root -f gaussians1 -x var0 var1
+	```
+	[![plots/histograms_2branches.png](plots/histograms_2branches.png)](plots/histograms_2branches.json)

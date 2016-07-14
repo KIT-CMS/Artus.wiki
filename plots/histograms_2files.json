@@ -1,0 +1,16 @@
+{
+    "filename": "histograms_2files", 
+    "files": [
+        "gaussians.root", 
+        "gaussians1000.root"
+    ], 
+    "folders": [
+        "gaussians"
+    ], 
+    "plot_modules": [
+        "PlotRoot"
+    ], 
+    "x_expressions": [
+        "var0"
+    ]
+}

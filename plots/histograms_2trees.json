@@ -1,9 +1,11 @@
 {
+    "filename": "histograms_2trees", 
     "files": [
         "gaussians3.root"
     ], 
     "folders": [
-        "gaussians1"
+        "gaussians1", 
+        "gaussians2"
     ], 
     "plot_modules": [
         "PlotRoot"
