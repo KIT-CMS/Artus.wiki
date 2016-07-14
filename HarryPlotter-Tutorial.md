@@ -50,6 +50,8 @@ Similar tools can be easily added. Get inspired by looking at the code of these 
 
 *The examples here are based on the testing files generated [above](#create-testing-root-file).*
 
+The default input module of HarryPlotter (`InputRoot`) is able to read in data from ROOT trees as well as every other drawable ROOT object (e.g. histograms, graphs and functions). Two arguments are important to specify the input: `-i` and `-f`. The first takes the input ROOT file(s) and the second the folder(s)/path(s) inside the ROOT file pointing either to a `TDirectory` containing drawable objects or to a `TTree` object.
+
 ## Trees as input
 
 *In this section, all plots are done with the PlotRoot backend with the additional option `--plot-modules PlotRoot`.*
