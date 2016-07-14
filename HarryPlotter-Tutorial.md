@@ -48,7 +48,7 @@ Similar tools can be easily added. Get inspired by looking at the code of these 
 
 # Plotting
 
-*The examples here are based on the testing files generated [above](https://github.com/artus-analysis/Artus/wiki/HarryPlotter-Tutorial#create-testing-root-file).*
+*The examples here are based on the testing files generated [above](#create-testing-root-file).*
 
 ## Trees as input
 
