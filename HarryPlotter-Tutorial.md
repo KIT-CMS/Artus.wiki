@@ -94,7 +94,15 @@ where `<file>`/`<folder>` are the arguments of `-i`/`-f`. Then the histograms ar
 ```
 TTree.Draw([[<z>:]<y>:]<x> >>name <binning>, <weight>, <tree draw option>)
 ```
-where the arguments `-x`/`-y`/`-z`, `--x-bins`/`--y-bins`/`--z-bins`, `-w` and `--tree-draw-options` are used. This means, that these arguments support all options documented in the link above.
+where the arguments `-x`/`-y`/`-z`, `--x-bins`/`--y-bins`/`--z-bins`, `-w` and `--tree-draw-options` are used. This means, that these arguments support all options documented in the link above. The calls of these two functions are printed with debug options `--log-level debug`. For example,
+```bash
+harry.py -i gaussians3.root -f gaussians1 -x var0 --log-level debug
+```
+gives the output
+```
+Reading from ntuple gaussians3.root/gaussians1 ...
+ROOT.TTree.Draw("var0>>histogram_1b95afa2adc1683092da6ef154c4bbdf(25,,)", "1.0", " GOFF")
+```
 
 
 
