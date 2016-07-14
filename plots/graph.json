@@ -1,0 +1,27 @@
+{
+    "filename": "graph", 
+    "files": [
+        "gaussians3.root"
+    ], 
+    "folders": [
+        "gaussians1"
+    ], 
+    "markers": [
+        "PL"
+    ], 
+    "plot_modules": [
+        "PlotRoot"
+    ], 
+    "tree_draw_options": [
+        "TGraph"
+    ], 
+    "weights": [
+        "Entry$ < 20"
+    ], 
+    "x_expressions": [
+        "Entry$"
+    ], 
+    "y_expressions": [
+        "var0"
+    ]
+}

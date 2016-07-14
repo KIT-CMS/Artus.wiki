@@ -131,6 +131,14 @@ Some examples:
 	[![plots/profile_1d.png](plots/profile_1d.png)](plots/profile_1d.json)
 	[![plots/profile_2d.png](plots/profile_2d.png)](plots/profile_2d.json)
 
+* #### Graphs
+	```
+	harry.py -h | grep " --tree-draw-options" -A 21
+	harry.py -i gaussians3.root -f gaussians1 -x Entry$ -y var0 --tree-draw-options TGraph -w "Entry$ < 20" --plot-modules PlotRoot -m PL
+	harry.py -i gaussians3.root -f gaussians1 -x Entry$:0.3 -y "var0:sqrt(var0)" --tree-draw-options TGraphErrors -w "Entry$ < 20" --plot-modules PlotRoot -m P
+	```
+	[![plots/graph.png](plots/graph.png)](plots/graph.json)
+	[![plots/graph_errors.png](plots/graph_errors.png)](plots/graph_errors.json)
 
 ### Fill multiple histograms from diffent inputs
 
