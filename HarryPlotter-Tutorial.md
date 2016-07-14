@@ -12,31 +12,31 @@ Execute it to get an example file for plotting. This tutorial is based on the ou
 
 There are several ways to inspect the contend of a ROOT file. This works for arbitrary ROOT files.
 
-* TBrowser in interactive ROOT sessions
+* ### TBrowser in interactive ROOT sessions
 
 	```bash
 	tBrowser.sh gaussians.root
 	```
 
-* Print objects (and types) within ROOT files in the shell
+* ### Print objects (and types) within ROOT files in the shell
 
 	```bash
 	get_root_file_content.py gaussians.root [--log-level debug]
 	```
 	This script is in many cases the fastest option to see what objects a ROOT file contains. By using the debug logging option, the `TObject.Print` functions are called.
 
-* Print numbers of entries of all trees in a ROOT file
+* ### Print numbers of entries of all trees in a ROOT file
 	```bash
 	get_entries.py gaussians.root
 	```
 
-* Print contents of all trees in a ROOT file
+* ### Print contents of all trees in a ROOT file
 	```bash
 	print_trees.py gaussians.root
 	```
 	The size of the output corresponds to the size of the trees. Therefore this script is rather recommended for small trees.
 
-* Print binning of all histograms in a ROOT file
+* ### Print binning of all histograms in a ROOT file
 	```bash
 	get_binning.py gaussians.root
 	```
