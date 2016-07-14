@@ -39,6 +39,6 @@ get_entries.py gaussians.root
 	```bash
 	get_binning.py gaussians.root
 	```
-	(This does not give an output for the file `gaussians.root`, because it does not contain any histogram.)
+	*This does not give an output for the file `gaussians.root`, because it does not contain any histogram.*
 
 Similar tools can be easily added. Get inspired by looking at the code of these scripts.
