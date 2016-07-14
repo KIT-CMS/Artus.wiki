@@ -123,6 +123,14 @@ Some examples:
 	[![plots/histogram_selection_1.png](plots/histogram_selection_1.png)](plots/histogram_selection_1.json)
 	[![plots/histogram_selection_2.png](plots/histogram_selection_2.png)](plots/histogram_selection_2.json)
 
+* #### Profile Plots
+	```bash
+	harry.py -i gaussians3.root -f gaussians1 -x var0 -y var1 --tree-draw-options profs
+	harry.py -i gaussians3.root -f gaussians1 -x var0 -y var1 -z var2 --tree-draw-options profs
+	```
+	[![plots/profile_1d.png](plots/profile_1d.png)](plots/profile_1d.json)
+	[![plots/profile_2d.png](plots/profile_2d.png)](plots/profile_2d.json)
+
 
 ### Fill multiple histograms from diffent inputs
 

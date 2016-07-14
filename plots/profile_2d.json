@@ -1,0 +1,24 @@
+{
+    "filename": "profile_2d", 
+    "files": [
+        "gaussians3.root"
+    ], 
+    "folders": [
+        "gaussians1"
+    ], 
+    "plot_modules": [
+        "PlotRoot"
+    ], 
+    "tree_draw_options": [
+        "profs"
+    ], 
+    "x_expressions": [
+        "var0"
+    ], 
+    "y_expressions": [
+        "var1"
+    ], 
+    "z_expressions": [
+        "var2"
+    ]
+}
