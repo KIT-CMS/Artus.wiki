@@ -104,6 +104,8 @@ Reading from ntuple gaussians3.root/gaussians1 ...
 ROOT.TTree.Draw("var0>>histogram_1b95afa2adc1683092da6ef154c4bbdf(25,,)", "1.0", " GOFF")
 ```
 
+Some examples:
+
 * #### Plotting formulas evaluated with tree variables
 	The syntax of formulas is described in the [documenation of the TFormula class](https://root.cern.ch/doc/master/classTFormula.html).
 	```bash
