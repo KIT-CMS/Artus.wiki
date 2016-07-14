@@ -92,9 +92,9 @@ TChain.Add(<file>/<folder>)
 ```
 where `<file>`/`<folder>` are the arguments of `-i`/`-f`. Then the histograms are filled using the functionallity of
 ```
-TTree.Draw([[<z>:]<y>:]<x>>>name<binning>, <weight>, <tree draw option>)
+TTree.Draw([[<z>:]<y>:]<x> >>name <binning>, <weight>, <tree draw option>)
 ```
-where the arguments `-x`/`-y`/`-z`, `-w` and `--tree-draw-options` are used. This means, that these arguments support all options documented in the link above.
+where the arguments `-x`/`-y`/`-z`, `--x-bins`/`--y-bins`/`--z-bins`, `-w` and `--tree-draw-options` are used. This means, that these arguments support all options documented in the link above.
 
 
 
