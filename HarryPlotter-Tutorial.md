@@ -55,3 +55,12 @@ The default input module of HarryPlotter (`InputRoot`) is able to read in data f
 ## Trees as input
 
 *In this section, all plots are done with the PlotRoot backend with the additional option `--plot-modules PlotRoot`.*
+
+### Fill a histogram with the values of a single branch
+
+```bash
+harry.py --plot-modules PlotRoot -i gaussians3.root -f gaussians1 -x var0
+```
+[![plots/var0.png](plots/var0.png)](plots/var0.json)
+
+
