@@ -86,6 +86,15 @@ The default input module of HarryPlotter (`InputRoot`) is able to read in data f
 
 ### The full functionallity of `TTree.Draw`
 
+The functionallity of the InputRoot module of HarryPlotter is completely based on the very versatile functions [TChain.Add](https://root.cern.ch/doc/master/classTChain.html#a78a896924ac6c7d3691b7e013bcbfb1c) and [TTree.Draw](https://root.cern.ch/doc/master/classTTree.html#a73450649dc6e54b5b94516c468523e45) in ROOT. First the input tree is filled with calls of
+```
+TChain.Add(<file>/<folder>)
+```
+where `<file>`/`<folder>` are the arguments of `-i`/`-f`. Then the histograms are filled using the functionallity of
+```
+TTree.Draw([[<z>:]<y>:]<x>>>name<binning>, <weight>, <tree draw option>)
+```
+where the arguments `-x`/`-y`/`-z`, `-w` and `--tree-draw-options` are used. This means, that these arguments support all options documented in the link above.
 
 
 
