@@ -1,5 +1,9 @@
 *This tutorial is based on the ROOT files generated in the [first step](https://github.com/artus-analysis/Artus/wiki/Tutorial-I:-Reading-ROOT-Input#create-root-files-for-testing-purposes).*
 
+# Labels and legends
+
+All labeling options accept plain strings and/or Latex formulas. **In the PlotRoot the Latex syntax has to follow the special [`TLatex`](https://root.cern.ch/doc/master/classTLatex.html) rules.**
+
 # General plotting styles
 
 ## Markers
