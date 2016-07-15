@@ -62,7 +62,7 @@ The default input module of HarryPlotter (`InputRoot`) is able to read in data f
 	```bash
 	harry.py -i gaussians3.root -f gaussians1 -x var0
 	```
-	[<img src="plots/histogram_1d.png" alt="plots/histogram_1d.png" style="width: 200px;"/>](plots/histogram_1d.json)
+	[<img src="plots/histogram_1d.png" alt="plots/histogram_1d.png" width="200px"/>](plots/histogram_1d.json)
 	[![plots/histogram_1d.png](plots/histogram_1d.png)](plots/histogram_1d.json)
 
 * #### 2D
