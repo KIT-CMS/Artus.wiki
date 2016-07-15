@@ -7,7 +7,7 @@ HarryPlotter has to ensure, that all list that belong together, have the same nu
 harry.py --help | grep "Input options" -A 75
 ```
 
-In case the specified parameter values do not match in terms of list length, HappyPlotter expands the shorter lists to match the size of the longest list. These expansions are performed by the function [`Processor.prepare_list_args`](https://github.com/artus-analysis/Artus/blob/master/HarryPlotter/python/processor.py#L42-L81). Therefore all expansions can be found by [searching for calls of these function](https://github.com/artus-analysis/Artus/search?utf8=%E2%9C%93&q=prepare_list_args).
+In case the specified parameter values do not match in terms of list length, HappyPlotter expands the shorter lists to match the size of the longest list. These expansions are performed by the function [`Processor.prepare_list_args`](https://github.com/artus-analysis/Artus/blob/master/HarryPlotter/python/processor.py#L42-L81), which provides extensive debug output about all steps. Therefore all expansions can be found by [searching for calls of these function](https://github.com/artus-analysis/Artus/search?utf8=%E2%9C%93&q=prepare_list_args).
 
 # Example: Expansion in InputRoot
 
