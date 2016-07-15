@@ -1,0 +1,21 @@
+{
+    "filename": "function_2d_colormap_root", 
+    "input_modules": [
+        "InputInteractive"
+    ], 
+    "markers": [
+        "COLZ"
+    ], 
+    "plot_modules": [
+        "PlotRoot"
+    ], 
+    "x_bins": [
+        "100,-10,10"
+    ], 
+    "x_expressions": [
+        "x*y"
+    ], 
+    "y_bins": [
+        "100,-10,10"
+    ]
+}

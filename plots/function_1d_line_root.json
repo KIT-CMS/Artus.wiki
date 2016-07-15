@@ -1,0 +1,18 @@
+{
+    "filename": "function_1d_line_root", 
+    "input_modules": [
+        "InputInteractive"
+    ], 
+    "markers": [
+        "L"
+    ], 
+    "plot_modules": [
+        "PlotRoot"
+    ], 
+    "x_bins": [
+        "100,-10,10"
+    ], 
+    "x_expressions": [
+        "x^2"
+    ]
+}
