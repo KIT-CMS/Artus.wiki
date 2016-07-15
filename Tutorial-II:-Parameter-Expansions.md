@@ -50,3 +50,4 @@ Argument list expansion: InputRoot options
 		friend_trees -> None
 		tree_draw_options -> 
 ```
+As the maximum list length is 1, there is only one item to iterate (`Item 0`). The specified values, `files -> ['gaussians3.root']`, `folders -> gaussians1` and `x_expressions -> var0` are recognised as expected. The values for the other parameters remain empty or, if available, at the given default value.
