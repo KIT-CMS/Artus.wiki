@@ -29,7 +29,7 @@ In case the specified parameter values do not match in terms of list length, Hap
 
 In case of the most simple example
 ```bash
-harry.py -i gaussians3.root -f "gaussians1 gaussians2" -x var0 --log-level debug
+harry.py -i gaussians3.root -f gaussians1 -x var0 --log-level debug
 ```
 the following debug information is printed out.
 ```
@@ -45,7 +45,7 @@ Argument list expansion: InputRoot options
 		scale_factors -> 1.0
 		files -> ['gaussians3.root']
 		directories -> None
-		folders -> gaussians1 gaussians2
+		folders -> gaussians1
 		weights -> 1.0
 		friend_trees -> None
 		tree_draw_options -> 
