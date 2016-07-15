@@ -1,0 +1,18 @@
+{
+    "filename": "histogram_1d_line_root", 
+    "files": [
+        "gaussians3.root"
+    ], 
+    "folders": [
+        "gaussians1"
+    ], 
+    "markers": [
+        "LINE"
+    ], 
+    "plot_modules": [
+        "PlotRoot"
+    ], 
+    "x_expressions": [
+        "var0"
+    ]
+}
