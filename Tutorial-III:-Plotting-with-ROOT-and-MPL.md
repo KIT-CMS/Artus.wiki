@@ -6,21 +6,21 @@ There are three important plotting modules in HarryPlotter: `PlotRoot`, `PlotMpl
 
 ## Histograms
 
-* Filled 1D histogram
+* ### Filled 1D histogram
 
-* 1D histogram as line
+* ### 1D histogram as line
 
-* Histogram with points and error bars
+* ### Histogram with points and error bars
 
-* 2D histograms
+* ### 2D histograms
 
 ## Drawing Graphs
 
-* 1D Graphs as points with error bars
+* ### 1D Graphs as points with error bars
 
-* 1D Graphs as lines
+* ### 1D Graphs as lines
 
-* 2D Graphs
+* ### 2D Graphs
 
 ## Drawing Functions
 
