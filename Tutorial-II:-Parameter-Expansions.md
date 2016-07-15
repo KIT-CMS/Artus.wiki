@@ -31,7 +31,7 @@ In case the specified parameter values do not match in terms of list length, Hap
 
 In case of the most simple example
 ```bash
-harry.py -i gaussians3.root -f gaussians1 -x var0 --log-level debug
+harry.py --log-level debug -i gaussians3.root -f gaussians1 -x var0
 ```
 the following debug information is printed out.
 ```
