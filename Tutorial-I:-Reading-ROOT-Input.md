@@ -62,14 +62,13 @@ The default input module of HarryPlotter (`InputRoot`) is able to read in data f
 	```bash
 	harry.py -i gaussians3.root -f gaussians1 -x var0
 	```
-	[<img src="plots/histogram_1d.png" alt="plots/histogram_1d.png" width="48%"/>](plots/histogram_1d.json) [<img src="plots/histogram_1d.png" alt="plots/histogram_1d.png" width="48%"/>](plots/histogram_1d.json)
-	[![plots/histogram_1d.png](plots/histogram_1d.png)](plots/histogram_1d.json)
+	[<img src="plots/histogram_1d.png" alt="plots/histogram_1d.png" width="48%"/>](plots/histogram_1d.json)
 
 * #### 2D
 	```bash
 	harry.py -i gaussians3.root -f gaussians1 -x var0 -y var1
 	```
-	[![plots/histogram_2d.png](plots/histogram_2d.png)](plots/histogram_2d.json)
+	[<img src="plots/histogram_2d.png" alt="plots/histogram_2d.png" width="48%"/>](plots/histogram_2d.json)
 
 ### Weighted histograms
 
@@ -77,13 +76,13 @@ The default input module of HarryPlotter (`InputRoot`) is able to read in data f
 	```bash
 	harry.py -i gaussians3.root -f gaussians1 -x var0 -w var1
 	```
-	[![plots/histogram_1d_weighted.png](plots/histogram_1d_weighted.png)](plots/histogram_1d_weighted.json)
+	[<img src="plots/histogram_1d_weighted.png" alt="plots/histogram_1d_weighted.png" width="48%"/>](plots/histogram_1d_weighted.json)
 
 * #### 2D
 	```bash
 	harry.py -i gaussians3.root -f gaussians1 -x var0 -y var1 -w var2
 	```
-	[![plots/histogram_2d_weighted.png](plots/histogram_2d_weighted.png)](plots/histogram_2d_weighted.json)
+	[<img src="plots/histogram_2d_weighted.png" alt="plots/histogram_2d_weighted.png" width="48%"/>](plots/histogram_2d_weighted.json)
 
 ### The full functionallity of TTree.Draw
 
@@ -113,24 +112,24 @@ Some examples:
 	harry.py -i gaussians3.root -f gaussians1 -x "abs((var0+var1) * var2)"
 	harry.py -i gaussians3.root -f gaussians1 -x "(Entry$ % 2) * var0"
 	```
-	[![plots/histogram_formula_1.png](plots/histogram_formula_1.png)](plots/histogram_formula_1.json)
-	[![plots/histogram_formula_2.png](plots/histogram_formula_2.png)](plots/histogram_formula_2.json)
+	[<img src="plots/histogram_formula_1.png" alt="plots/histogram_formula_1.png" width="48%"/>](plots/histogram_formula_1.json)
+	[<img src="plots/histogram_formula_2.png" alt="plots/histogram_formula_2.png" width="48%"/>](plots/histogram_formula_2.json)
 
 * #### Cuts/Selections
 	```bash
 	harry.py -i gaussians3.root -f gaussians1 -x var0 -y var1 -w "(var0 < 5) * (var1 > -20)"
 	harry.py -i gaussians3.root -f gaussians1 -x var0 -w "Entry$ < 100"
 	```
-	[![plots/histogram_selection_1.png](plots/histogram_selection_1.png)](plots/histogram_selection_1.json)
-	[![plots/histogram_selection_2.png](plots/histogram_selection_2.png)](plots/histogram_selection_2.json)
+	[<img src="plots/histogram_selection_1.png" alt="plots/histogram_selection_1.png" width="48%"/>](plots/histogram_selection_1.json)
+	[<img src="plots/histogram_selection_2.png" alt="plots/histogram_selection_2.png" width="48%"/>](plots/histogram_selection_2.json)
 
 * #### Profile Plots
 	```bash
 	harry.py -i gaussians3.root -f gaussians1 -x var0 -y var1 --tree-draw-options profs
 	harry.py -i gaussians3.root -f gaussians1 -x var0 -y var1 -z var2 --tree-draw-options profs
 	```
-	[![plots/profile_1d.png](plots/profile_1d.png)](plots/profile_1d.json)
-	[![plots/profile_2d.png](plots/profile_2d.png)](plots/profile_2d.json)
+	[<img src="plots/profile_1d.png" alt="plots/profile_1d.png" width="48%"/>](plots/profile_1d.json)
+	[<img src="plots/profile_2d.png" alt="plots/profile_2d.png" width="48%"/>](plots/profile_2d.json)
 
 * #### Graphs
 	```
@@ -138,8 +137,8 @@ Some examples:
 	harry.py -i gaussians3.root -f gaussians1 -x Entry$ -y var0 --tree-draw-options TGraph -w "Entry$ < 20" --plot-modules PlotRoot -m PL
 	harry.py -i gaussians3.root -f gaussians1 -x Entry$:0.3 -y "var0:sqrt(abs(var0))" --tree-draw-options TGraphErrors -w "Entry$ < 20" --plot-modules PlotRoot -m P
 	```
-	[![plots/graph.png](plots/graph.png)](plots/graph.json)
-	[![plots/graph_errors.png](plots/graph_errors.png)](plots/graph_errors.json)
+	[<img src="plots/graph.png" alt="plots/graph.png" width="48%"/>](plots/graph.json)
+	[<img src="plots/graph_errors.png" alt="plots/graph_errors.png" width="48%"/>](plots/graph_errors.json)
 
 ### Fill multiple histograms from diffent inputs
 
@@ -147,16 +146,16 @@ Some examples:
 	```bash
 	harry.py -i gaussians.root gaussians1000.root -f gaussians -x var0
 	```
-	[![plots/histograms_2files.png](plots/histograms_2files.png)](plots/histograms_2files.json)
+	[<img src="plots/histograms_2files.png" alt="plots/histograms_2files.png" width="48%"/>](plots/histograms_2files.json)
 
 * #### Different trees
 	```bash
 	harry.py -i gaussians3.root -f gaussians1 gaussians2 -x var0
 	```
-	[![plots/histograms_2trees.png](plots/histograms_2trees.png)](plots/histograms_2trees.json)
+	[<img src="plots/histograms_2trees.png" alt="plots/histograms_2trees.png" width="48%"/>](plots/histograms_2trees.json)
 
 * #### Different branches
 	```bash
 	harry.py -i gaussians3.root -f gaussians1 -x var0 var1
 	```
-	[![plots/histograms_2branches.png](plots/histograms_2branches.png)](plots/histograms_2branches.json)
+	[<img src="plots/histograms_2branches.png" alt="plots/histograms_2branches.png" width="48%"/>](plots/histograms_2branches.json)
