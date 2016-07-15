@@ -26,3 +26,27 @@ In case the specified parameter values do not match in terms of list length, Hap
 * `weights`
 * `tree_draw_options`
 * `scale_factors`
+
+In case of the most simple example
+```bash
+harry.py -i gaussians3.root -f "gaussians1 gaussians2" -x var0 --log-level debug
+```
+the following debug information is printed out.
+```
+Argument list expansion: InputRoot options
+	Item 0:
+		nicks -> None
+		x_expressions -> var0
+		y_expressions -> None
+		z_expressions -> None
+		x_bins -> None
+		y_bins -> None
+		z_bins -> None
+		scale_factors -> 1.0
+		files -> ['gaussians3.root']
+		directories -> None
+		folders -> gaussians1 gaussians2
+		weights -> 1.0
+		friend_trees -> None
+		tree_draw_options -> 
+```
