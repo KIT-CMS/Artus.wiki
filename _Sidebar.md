@@ -15,3 +15,4 @@
 - [Web Plotting](https://github.com/artus-analysis/Artus/wiki/Web-Plotting)
 - [Tutorial I: Reading ROOT Input](https://github.com/artus-analysis/Artus/wiki/Tutorial-I:-Reading-ROOT-Input)
 - [Tutorial II: Analysis Modules](https://github.com/artus-analysis/Artus/wiki/Tutorial-II:-Analysis-Modules)
+- [Tutorial III: Plotting with ROOT and MPL](https://github.com/artus-analysis/Artus/wiki/Tutorial-III:-Plotting-with-ROOT-and-MPL)
