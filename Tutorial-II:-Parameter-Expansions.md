@@ -13,9 +13,16 @@ In case the specified parameter values do not match in terms of list length, Hap
 
 [In the `InputRoot` module all list-type parameters regarding the inputs are expanded](https://github.com/artus-analysis/Artus/blob/master/HarryPlotter/python/input_modules/inputroot.py#L79):
 * nicks
-* files, directories, folders
-* x_expressions, y_expressions, z_expressions
-* x_bins, y_bins, z_bins
-* weights, scale_factors
-* tree_draw_options
+* directories
+* files
+* folders
 * friend_trees
+* x_expressions
+* y_expressions
+* z_expressions
+* x_bins
+* y_bins
+* z_bins
+* weights
+* tree_draw_options
+* scale_factors
