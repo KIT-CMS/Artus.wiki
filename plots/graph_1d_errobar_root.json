@@ -1,0 +1,27 @@
+{
+    "filename": "graph_1d_errobar_root", 
+    "files": [
+        "gaussians3.root"
+    ], 
+    "folders": [
+        "gaussians1"
+    ], 
+    "markers": [
+        "P"
+    ], 
+    "plot_modules": [
+        "PlotRoot"
+    ], 
+    "tree_draw_options": [
+        "TGraphErrors"
+    ], 
+    "weights": [
+        "Entry$ < 20"
+    ], 
+    "x_expressions": [
+        "Entry$:0.3"
+    ], 
+    "y_expressions": [
+        "var0:sqrt(abs(var0))"
+    ]
+}
