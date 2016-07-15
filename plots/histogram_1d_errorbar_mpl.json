@@ -1,0 +1,18 @@
+{
+    "filename": "histogram_1d_errorbar_mpl", 
+    "files": [
+        "gaussians3.root"
+    ], 
+    "folders": [
+        "gaussians1"
+    ], 
+    "markers": [
+        "o"
+    ], 
+    "plot_modules": [
+        "PlotMpl"
+    ], 
+    "x_expressions": [
+        "var0"
+    ]
+}

@@ -1,0 +1,27 @@
+{
+    "filename": "graph_1d_line_mpl", 
+    "files": [
+        "gaussians3.root"
+    ], 
+    "folders": [
+        "gaussians1"
+    ], 
+    "line_styles": [
+        "-"
+    ], 
+    "plot_modules": [
+        "PlotMpl"
+    ], 
+    "tree_draw_options": [
+        "TGraph"
+    ], 
+    "weights": [
+        "Entry$ < 20"
+    ], 
+    "x_expressions": [
+        "Entry$"
+    ], 
+    "y_expressions": [
+        "var0"
+    ]
+}

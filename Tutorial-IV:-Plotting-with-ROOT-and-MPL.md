@@ -11,7 +11,7 @@ There are three important plotting modules in HarryPlotter: `PlotRoot`, `PlotMpl
 * ### Filled 1D histogram
 	```bash
 	harry.py --plot-modules PlotRoot -m HIST -i gaussians3.root -f gaussians1 -x var0
-	# harry.py --plot-modules PlotMpl <options> -i gaussians3.root -f gaussians1 -x var0
+	harry.py --plot-modules PlotMpl -m bar -i gaussians3.root -f gaussians1 -x var0
 	```
 	[<img src="plots/histogram_1d_filled_root.png" alt="plots/histogram_1d_filled_root.png" width="48%"/>](plots/histogram_1d_filled_root.json)
 	[<img src="plots/histogram_1d_filled_mpl.png" alt="plots/histogram_1d_filled_mpl.png" width="48%"/>](plots/histogram_1d_filled_mpl.json)
@@ -27,7 +27,7 @@ There are three important plotting modules in HarryPlotter: `PlotRoot`, `PlotMpl
 * ### Histogram with points and error bars
 	```bash
 	harry.py --plot-modules PlotRoot -m E -i gaussians3.root -f gaussians1 -x var0
-	# harry.py --plot-modules PlotMpl <options> -i gaussians3.root -f gaussians1 -x var0
+	harry.py --plot-modules PlotMpl -m o -i gaussians3.root -f gaussians1 -x var0
 	```
 	[<img src="plots/histogram_1d_errorbar_root.png" alt="plots/histogram_1d_errorbar_root.png" width="48%"/>](plots/histogram_1d_errorbar_root.json)
 	[<img src="plots/histogram_1d_errorbar_mpl.png" alt="plots/histogram_1d_errorbar_mpl.png" width="48%"/>](plots/histogram_1d_errorbar_mpl.json)
@@ -35,7 +35,7 @@ There are three important plotting modules in HarryPlotter: `PlotRoot`, `PlotMpl
 * ### 2D histograms
 	```bash
 	harry.py --plot-modules PlotRoot -m COLZ -i gaussians3.root -f gaussians1 -x var0 -y var1
-	# harry.py --plot-modules PlotMpl <options> -i gaussians3.root -f gaussians1 -x var0 -y var1
+	harry.py --plot-modules PlotMpl --colormap -i gaussians3.root -f gaussians1 -x var0 -y var1
 	```
 	[<img src="plots/histogram_2d_colormap_root.png" alt="plots/histogram_2d_colormap_root.png" width="48%"/>](plots/histogram_2d_colormap_root.json)
 	[<img src="plots/histogram_2d_colormap_mpl.png" alt="plots/histogram_2d_colormap_mpl.png" width="48%"/>](plots/histogram_2d_colormap_mpl.json)
@@ -45,7 +45,7 @@ There are three important plotting modules in HarryPlotter: `PlotRoot`, `PlotMpl
 * ### 1D Graphs as points with error bars
 	```bash
 	harry.py --plot-modules PlotRoot -m P -i gaussians3.root -f gaussians1 -x Entry$:0.3 -y "var0:sqrt(abs(var0))" --tree-draw-options TGraphErrors -w "Entry$ < 20"
-	# harry.py --plot-modules PlotMpl <options> -i gaussians3.root -f gaussians1 -x Entry$:0.3 -y "var0:sqrt(abs(var0))" --tree-draw-options TGraphErrors -w "Entry$ < 20"
+	harry.py --plot-modules PlotMpl -m o -i gaussians3.root -f gaussians1 -x Entry$:0.3 -y "var0:sqrt(abs(var0))" --tree-draw-options TGraphErrors -w "Entry$ < 20"
 	```
 	[<img src="plots/graph_1d_errobar_root.png" alt="plots/graph_1d_errobar_root.png" width="48%"/>](plots/graph_1d_errobar_root.json)
 	[<img src="plots/graph_1d_errobar_mpl.png" alt="plots/graph_1d_errobar_mpl.png" width="48%"/>](plots/graph_1d_errobar_mpl.json)
@@ -53,7 +53,7 @@ There are three important plotting modules in HarryPlotter: `PlotRoot`, `PlotMpl
 * ### 1D Graphs as lines
 	```bash
 	harry.py --plot-modules PlotRoot -m L -i gaussians3.root -f gaussians1 -x Entry$ -y var0 --tree-draw-options TGraph -w "Entry$ < 20"
-	# harry.py --plot-modules PlotMpl <options> -i gaussians3.root -f gaussians1 -x Entry$ -y var0 --tree-draw-options TGraph -w "Entry$ < 20"
+	harry.py --plot-modules PlotMpl --line-styles - -i gaussians3.root -f gaussians1 -x Entry$ -y var0 --tree-draw-options TGraph -w "Entry$ < 20"
 	```
 	[<img src="plots/graph_1d_line_root.png" alt="plots/graph_1d_line_root.png" width="48%"/>](plots/graph_1d_line_root.json)
 	[<img src="plots/graph_1d_line_mpl.png" alt="plots/graph_1d_line_mpl.png" width="48%"/>](plots/graph_1d_line_mpl.json)

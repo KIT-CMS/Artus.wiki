@@ -1,0 +1,18 @@
+{
+    "filename": "histogram_1d_filled_mpl", 
+    "files": [
+        "gaussians3.root"
+    ], 
+    "folders": [
+        "gaussians1"
+    ], 
+    "markers": [
+        "bar"
+    ], 
+    "plot_modules": [
+        "PlotMpl"
+    ], 
+    "x_expressions": [
+        "var0"
+    ]
+}
