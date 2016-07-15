@@ -8,23 +8,27 @@ There are three important plotting modules in HarryPlotter: `PlotRoot`, `PlotMpl
 
 * ### Filled 1D histogram
 	```bash
-	higgsplot.py --plot-modules PlotRoot -m HIST -i gaussians3.root -f gaussians1 -x var0
+	harry.py --plot-modules PlotRoot -m HIST -i gaussians3.root -f gaussians1 -x var0
 	```
 	[<img src="plots/histogram_1d_filled_root.png" alt="plots/histogram_1d_filled_root.png" width="48%"/>](plots/histogram_1d_filled_root.json)
 
 * ### 1D histogram as line
 	```bash
-	higgsplot.py --plot-modules PlotRoot -m LINE -i gaussians3.root -f gaussians1 -x var0
+	harry.py --plot-modules PlotRoot -m LINE -i gaussians3.root -f gaussians1 -x var0
 	```
 	[<img src="plots/histogram_1d_line_root.png" alt="plots/histogram_1d_line_root.png" width="48%"/>](plots/histogram_1d_line_root.json)
 
 * ### Histogram with points and error bars
 	```bash
-	higgsplot.py --plot-modules PlotRoot -m E -i gaussians3.root -f gaussians1 -x var0
+	harry.py --plot-modules PlotRoot -m E -i gaussians3.root -f gaussians1 -x var0
 	```
 	[<img src="plots/histogram_1d_errorbar_root.png" alt="plots/histogram_1d_errorbar_root.png" width="48%"/>](plots/histogram_1d_errorbar_root.json)
 
 * ### 2D histograms
+	```bash
+	harry.py --plot-modules PlotRoot -m COLZ -i gaussians3.root -f gaussians1 -x var0 -y var1
+	```
+	[<img src="plots/histogram_2d_colormap_root.png" alt="plots/histogram_2d_colormap_root.png" width="48%"/>](plots/histogram_2d_colormap_root.json)
 
 ## Drawing Graphs
 

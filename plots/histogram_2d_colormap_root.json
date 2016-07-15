@@ -1,0 +1,21 @@
+{
+    "filename": "histogram_2d_colormap_root", 
+    "files": [
+        "gaussians3.root"
+    ], 
+    "folders": [
+        "gaussians1"
+    ], 
+    "markers": [
+        "COLZ"
+    ], 
+    "plot_modules": [
+        "PlotRoot"
+    ], 
+    "x_expressions": [
+        "var0"
+    ], 
+    "y_expressions": [
+        "var1"
+    ]
+}
