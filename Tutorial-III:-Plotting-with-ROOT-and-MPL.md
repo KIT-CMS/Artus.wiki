@@ -43,7 +43,7 @@ There are three important plotting modules in HarryPlotter: `PlotRoot`, `PlotMpl
 ## Drawing Graphs
 
 * ### 1D Graphs as points with error bars
-	```
+	```bash
 	harry.py --plot-modules PlotRoot -m P -i gaussians3.root -f gaussians1 -x Entry$:0.3 -y "var0:sqrt(abs(var0))" --tree-draw-options TGraphErrors -w "Entry$ < 20"
 	# harry.py --plot-modules PlotMpl <options> -i gaussians3.root -f gaussians1 -x Entry$:0.3 -y "var0:sqrt(abs(var0))" --tree-draw-options TGraphErrors -w "Entry$ < 20"
 	```
@@ -51,7 +51,7 @@ There are three important plotting modules in HarryPlotter: `PlotRoot`, `PlotMpl
 	[<img src="plots/graph_1d_errobar_mpl.png" alt="plots/graph_1d_errobar_mpl.png" width="48%"/>](plots/graph_1d_errobar_mpl.json)
 
 * ### 1D Graphs as lines
-	```
+	```bash
 	harry.py --plot-modules PlotRoot -m L -i gaussians3.root -f gaussians1 -x Entry$ -y var0 --tree-draw-options TGraph -w "Entry$ < 20"
 	# harry.py --plot-modules PlotMpl <options> -i gaussians3.root -f gaussians1 -x Entry$ -y var0 --tree-draw-options TGraph -w "Entry$ < 20"
 	```
