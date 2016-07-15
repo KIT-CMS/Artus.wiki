@@ -16,7 +16,7 @@ There are three important plotting modules in HarryPlotter: `PlotRoot`, `PlotMpl
 	```bash
 	higgsplot.py --plot-modules PlotRoot -m LINE -i gaussians3.root -f gaussians1 -x var0
 	```
-	[<img src="plots/histogram_1d_line.png_root" alt="plots/histogram_1d_line_root.png" width="48%"/>](plots/histogram_1d_line_root.json)
+	[<img src="plots/histogram_1d_line_root.png" alt="plots/histogram_1d_line_root.png" width="48%"/>](plots/histogram_1d_line_root.json)
 
 * ### Histogram with points and error bars
 	```bash
