@@ -9,7 +9,7 @@ harry.py --help | grep "Input options" -A 75
 
 In case the specified parameter values do not match in terms of list length, HappyPlotter expands the shorter lists to match the size of the longest list. These expansions are performed by the function [`Processor.prepare_list_args`](https://github.com/artus-analysis/Artus/blob/master/HarryPlotter/python/processor.py#L42-L81), which provides extensive debug output for all steps and prints warnings in case something unintentionally might occur. Therefore all expansions can be found by [searching for calls of these function](https://github.com/artus-analysis/Artus/search?utf8=%E2%9C%93&q=prepare_list_args).
 
-# Example: Expansion in InputRoot
+# Example: expansion in InputRoot
 
 [In the `InputRoot` module all list-type parameters regarding the inputs are expanded](https://github.com/artus-analysis/Artus/blob/master/HarryPlotter/python/input_modules/inputroot.py#L79):
 * `nicks`
@@ -26,6 +26,8 @@ In case the specified parameter values do not match in terms of list length, Hap
 * `weights`
 * `tree_draw_options`
 * `scale_factors`
+
+## Only one item - no expansion
 
 In case of the most simple example
 ```bash
@@ -51,3 +53,6 @@ Argument list expansion: InputRoot options
 		tree_draw_options -> 
 ```
 As the maximum list length is 1, there is only one item to iterate (`Item 0`). The specified values, `files -> ['gaussians3.root']`, `folders -> gaussians1` and `x_expressions -> var0` are recognised as expected. The values for the other parameters remain empty or, if available, at the given default value.
+
+## Iteration over only one paramter
+
