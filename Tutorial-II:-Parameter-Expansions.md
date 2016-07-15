@@ -1,1 +1,10 @@
 *This tutorial is based on the ROOT files generated in the [first step](https://github.com/artus-analysis/Artus/wiki/Tutorial-I:-Reading-ROOT-Input#create-root-files-for-testing-purposes).*
+
+Many parameters of HarryPlotter take lists of multiple elements as values, where the number of elements is not restricted. Two examples: Most of the parameters of the `InputRoot` module take as many elements as values as input objects have to be read in. Similarly, most of the plotting settings in the plot modules, e.g. `PlotRoot` take as many elements as values as objects have to be plotted. The `--help` option indicates clearly these list-type parameters by listing multiple possible values. The long forms of the parameter names also should contain the plural-"s".
+
+HarryPlotter has to ensure, that all list that belong together, have the same number of parameters. The parameters that belong to such an expansion group are usually all list-type parameters of a certain parameters group, e.g. the `Input options`.
+```bash
+harry.py --help | grep "Input options" -A 75
+```
+
+In case the specified parameter values do not match in terms of list length, HappyPlotter expands the shorter lists to match the size of the longest list. These expansions are performed by the function [`Processor.prepare_list_args`](https://github.com/artus-analysis/Artus/blob/master/HarryPlotter/python/processor.py#L42-L81). Therefore all expansions can be found by [searching for calls of these function](https://github.com/artus-analysis/Artus/search?utf8=%E2%9C%93&q=prepare_list_args).
