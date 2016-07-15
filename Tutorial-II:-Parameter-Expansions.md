@@ -8,3 +8,21 @@ harry.py --help | grep "Input options" -A 75
 ```
 
 In case the specified parameter values do not match in terms of list length, HappyPlotter expands the shorter lists to match the size of the longest list. These expansions are performed by the function [`Processor.prepare_list_args`](https://github.com/artus-analysis/Artus/blob/master/HarryPlotter/python/processor.py#L42-L81). Therefore all expansions can be found by [searching for calls of these function](https://github.com/artus-analysis/Artus/search?utf8=%E2%9C%93&q=prepare_list_args).
+
+# Example: Expansion in InputRoot
+
+[In the `InputRoot` module all list-type parameters regarding the inputs are expanded](https://github.com/artus-analysis/Artus/blob/master/HarryPlotter/python/input_modules/inputroot.py#L79):
+* nicks
+* x_expressions
+* y_expressions
+* z_expressions
+* x_bins
+* y_bins
+* z_bins
+* scale_factors
+* files
+* directories
+* folders
+* weights
+* friend_trees
+* tree_draw_options
