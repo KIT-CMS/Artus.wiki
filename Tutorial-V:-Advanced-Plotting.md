@@ -19,7 +19,7 @@ All labeling options accept plain strings and/or Latex formulas. **In the PlotRo
 	harry.py --plot-modules PlotRoot --marker-styles 20 21 24 25 22 --marker-sizes 1.0 0.5 1.5 1.5 2.0 -m E --legend-markers ELP -i gaussians3.root -f gaussians1 -x var0 var1 var2 var3 var4 --legend 0.62 0.6 0.92 0.9 --labels " --marker-styles 20 --marker-sizes 1.0" " --marker-styles 21 --marker-sizes 0.5" " --marker-styles 24 --marker-sizes 1.5" " --marker-styles 25 --marker-sizes 1.5" " --marker-styles 22 --marker-sizes 2.0"
 	```
 	[<img src="plots/markers_1_root.png" alt="plots/markers_1_root.png" width="48%"/>](plots/markers_1_root.json)
-	[<img src="plots/marker_2_root.png" alt="plots/marker_2_root.png" width="48%"/>](plots/marker_2_root.json)
+	[<img src="plots/markers_2_root.png" alt="plots/markers_2_root.png" width="48%"/>](plots/markers_2_root.json)
 
 * ### PlotMpl module
 
