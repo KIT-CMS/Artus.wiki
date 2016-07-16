@@ -194,7 +194,7 @@ Argument list expansion: InputRoot options
 ```
 But now both the `files` and `folders` parameters are varied. The mapping of the parameters values in each iteration follows exactly the same sequence as specified in the program arguments.
 
-## Warings of possibly unintentional behaviour
+## Warnings of possibly unintentional behaviour
 
 The same plot is produced by
 ```bash
