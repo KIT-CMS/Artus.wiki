@@ -170,7 +170,7 @@ Argument list expansion: InputRoot options
 		y_bins -> None
 		z_bins -> None
 		scale_factors -> 1.0
-		files -> gaussians3.root
+		files -> ['gaussians3.root']
 		directories -> None
 		folders -> ['gaussians1']
 		weights -> 1.0
@@ -185,7 +185,7 @@ Argument list expansion: InputRoot options
 		y_bins -> None
 		z_bins -> None
 		scale_factors -> 1.0
-		files -> gaussians1000.root
+		files -> ['gaussians1000.root']
 		directories -> None
 		folders -> ['gaussians']
 		weights -> 1.0
@@ -204,4 +204,37 @@ but the following warning is given
 ```
 WARNING: Parameters 'nicks', 'x_expressions', 'y_expressions', 'z_expressions', 'x_bins', 'y_bins', 'z_bins', 'scale_factors', 'files', 'directories' require parameter list length of 3. Parameters 'folders'(2) will be replicated to match required length.
 ```
+
+HarryPlotter repeats the elements of lists that are shorter than the longest list. In case, shorter lists contain only one element, that behaviour is trivial: this element gets duplicated until the number of elements corresponds the length of the longest list (see section [Iteration over only one parameter](#iteration-over-only-one-parameter)). In case the shorter contains more than one element, the behaviour is still well defined: This full list gets duplicated until the number of elements corresponds the length of the longest list. Example: The shorter list contains two elements `a` and `b` and the longest list five elements. This results in an expansion of the shorter list to `[a, b, a, b, a]`. These elements get then matched with the ones of the longest list in the same ordering. In most cases, when a parameter is configured with more than one but less than the number of elements of the longest list, the resulting behaviour is not intended by the user and HarryPlotter assumes a misconfiguration. Therefore the warning is printed.
+
+In the example above, the warning says that the paramters `files` and others have a length of 3 (or could be trivially expanded) and the parameter `folders` has only two values and therefore gets expanded.
+
+The following example shows a misconfiguration
+```bash
+higgsplot.py -i gaussians3.root gaussians.root gaussians1000.root -f gaussians1 gaussians -x var0
+```
+Again, the same warning is given. Debug options `--log-level debug` reveal
+```
+	Item 2:
+		nicks -> None
+		x_expressions -> var0
+		y_expressions -> None
+		z_expressions -> None
+		x_bins -> None
+		y_bins -> None
+		z_bins -> None
+		scale_factors -> 1.0
+		files -> ['gaussians1000.root']
+		directories -> None
+		folders -> ['gaussians1']
+		weights -> 1.0
+		friend_trees -> None
+		tree_draw_options -> 
+```
+that in the last item again the first configured `folder` (`gaussians1`) is matched to the iteration with `files -> [gaussians1000.root]`. As this file does not contain a tree named `gaussians1`, the configuration is wrong and an error is thrown later.
+```
+ERROR: Could not find ROOT object "gaussians1" in file "gaussians1000.root"! (roottools.py: line 71)
+CRITICAL: Error getting ROOT object from file. Exiting. (inputroot.py: line 153)
+```
+In other cases, the run of HarryPlotter is still well defined and does fail. However, a possible misconfiguration might be more difficult to notice without this warning.
 
