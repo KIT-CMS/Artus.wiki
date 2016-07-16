@@ -12,13 +12,13 @@ Axis labels are set via the parameters `--x-label`/`-y-label`/`--z-label`. The t
 	```bash
 	harry.py --plot-modules PlotRoot --x-label "Resolution #sigma=x_{gen}-x_{reco}" --y-label "Events #frac{dN}{d#sigma}" --title "#mu#tau_{had} Channel" --labels Data "Z#rightarrow#tau#tau" "Other Bkg." --legend 0.2 0.7 0.5 0.9 -i gaussians3.root -f gaussians1 gaussians2 gaussians3 -x var0
 	```
-	[<img src="plots/labels_root.png" alt="plots/labels_root.png width="50%"/>](plots/labels_root.json)
+	[<img src="plots/labels_root.png" alt="plots/labels_root.png width="75%"/>](plots/labels_root.json)
 
 * ### PlotMpl module
 	```bash
 	harry.py --plot-modules PlotMpl --x-label "Resolution \$\sigma=x_\mathrm{gen}-x_\mathrm{reco}\$" --y-label "Events \$\frac{\mathrm{d}N}{\mathrm{d}\sigma}\$" --title "$\mu\tau_\mathrm{had}$ Channel" --labels Data "\$Z\rightarrow\tau\tau\$" "Other Bkg." --legend best -i gaussians3.root -f gaussians1 gaussians2 gaussians3 -x var0
 	```
-	[<img src="plots/labels_mpl.png" alt="plots/labels_mpl.png width="50%"/>](plots/labels_mpl.json)
+	[<img src="plots/labels_mpl.png" alt="plots/labels_mpl.png width="75%"/>](plots/labels_mpl.json)
 
 ## Markers
 
@@ -28,13 +28,13 @@ Axis labels are set via the parameters `--x-label`/`-y-label`/`--z-label`. The t
 	```bash
 	harry.py --plot-modules PlotRoot -m HIST E2 E LINE --legend-markers F F ELP L -i gaussians3.root gaussians3.root gaussians3.root gaussians1000.root -f gaussians1 gaussians2 gaussians3 gaussians -x var0 --labels " -m HIST --legend-markers F" " -m E2 --legend-markers F" " -m E --legend-markers ELP" " -m LINE --legend-markers L" --legend 0.2 0.6 0.5 0.9 -C kRed-10 1 1 2
 	```
-	[<img src="plots/markers_1_root.png" alt="plots/markers_1_root.png width="50%"/>](plots/markers_1_root.json)
+	[<img src="plots/markers_1_root.png" alt="plots/markers_1_root.png width="75%"/>](plots/markers_1_root.json)
 	
 	The marker styles and widths are set with `--marker-styles`/`--marker-sizes`. Possible values are documented in the [`TAttMarker`](https://root.cern.ch/root/html524/TAttMarker.html) class of ROOT. In cases a legend is drawn, the marker styles in the legend have to manually adjusted using `--legend-markers`, which takes the values documented in the [`TLegend.AddEntry`](https://root.cern.ch/doc/master/classTLegend.html#a0fa2f13a4fea32bf9e1558a7b8df2d24) function.
 	```bash
 	harry.py --plot-modules PlotRoot --marker-styles 20 21 24 25 22 --marker-sizes 1.0 0.5 1.5 1.5 2.0 -m E --legend-markers ELP -i gaussians3.root -f gaussians1 -x var0 var1 var2 var3 var4 --legend 0.62 0.6 0.92 0.9 --labels " --marker-styles 20 --marker-sizes 1.0" " --marker-styles 21 --marker-sizes 0.5" " --marker-styles 24 --marker-sizes 1.5" " --marker-styles 25 --marker-sizes 1.5" " --marker-styles 22 --marker-sizes 2.0"
 	```
-	[<img src="plots/markers_2_root.png" alt="plots/markers_2_root.png width="50%"/>](plots/markers_2_root.json)
+	[<img src="plots/markers_2_root.png" alt="plots/markers_2_root.png width="75%"/>](plots/markers_2_root.json)
 
 * ### PlotMpl module
 
