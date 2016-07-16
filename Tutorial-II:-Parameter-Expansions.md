@@ -34,6 +34,7 @@ In case of the most simple example
 harry.py --log-level debug -i gaussians3.root -f gaussians1 -x var0
 ```
 [<img src="plots/histogram_1d.png" alt="plots/histogram_1d.png" width="48%"/>](plots/histogram_1d.json)
+
 the following debug information is printed out.
 ```
 Argument list expansion: InputRoot options
