@@ -194,3 +194,14 @@ Argument list expansion: InputRoot options
 ```
 But now both the `files` and `folders` parameters are varied. The mapping of the parameters values in each iteration follows exactly the same sequence as specified in the program arguments.
 
+## Warings of possibly unintentional behaviour
+
+The same plot is produced by
+```bash
+higgsplot.py -i gaussians.root gaussians3.root gaussians1000.root -f gaussians gaussians1 -x var0
+```
+but the following warning is given
+```
+WARNING: Parameters 'nicks', 'x_expressions', 'y_expressions', 'z_expressions', 'x_bins', 'y_bins', 'z_bins', 'scale_factors', 'files', 'directories' require parameter list length of 3. Parameters 'folders'(2) will be replicated to match required length.
+```
+
