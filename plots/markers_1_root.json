@@ -1,0 +1,51 @@
+{
+    "colors": [
+        "kRed-10", 
+        "1", 
+        "1", 
+        "2"
+    ], 
+    "filename": "markers_1_root", 
+    "files": [
+        "gaussians3.root", 
+        "gaussians3.root", 
+        "gaussians3.root", 
+        "gaussians1000.root"
+    ], 
+    "folders": [
+        "gaussians1", 
+        "gaussians2", 
+        "gaussians3", 
+        "gaussians"
+    ], 
+    "labels": [
+        " -m HIST --legend-markers F", 
+        " -m E2 --legend-markers F", 
+        " -m E --legend-markers ELP", 
+        " -m LINE --legend-markers L"
+    ], 
+    "legend": [
+        0.2, 
+        0.6, 
+        0.5, 
+        0.9
+    ], 
+    "legend_markers": [
+        "F", 
+        "F", 
+        "ELP", 
+        "L"
+    ], 
+    "markers": [
+        "HIST", 
+        "E2", 
+        "E", 
+        "LINE"
+    ], 
+    "plot_modules": [
+        "PlotRoot"
+    ], 
+    "x_expressions": [
+        "var0"
+    ]
+}
