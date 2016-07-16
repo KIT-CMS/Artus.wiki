@@ -62,7 +62,7 @@ In most cases, multiple graphs have to be shown in a single plot that differ in 
 ```bash
 harry.py --log-level debug -i gaussians3.root -f gaussians1 -x var0 var1 var2
 ```
-[<img src="plots/histogram_1d.png" alt="plots/histogram_1d.png" width="48%"/>](plots/histogram_1d_3x.json)
+[<img src="plots/histogram_1d_3x.png" alt="plots/histogram_1d_3x.png" width="48%"/>](plots/histogram_1d_3x.json)
 
 Then the debug output lists three iterations.
 ```
