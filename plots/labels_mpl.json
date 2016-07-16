@@ -1,0 +1,26 @@
+{
+    "filename": "labels_mpl", 
+    "files": [
+        "gaussians3.root"
+    ], 
+    "folders": [
+        "gaussians1", 
+        "gaussians2", 
+        "gaussians3"
+    ], 
+    "labels": [
+        "Data", 
+        "$Z\\rightarrow\\tau\\tau$", 
+        "Other Bkg."
+    ], 
+    "legend": "best", 
+    "plot_modules": [
+        "PlotMpl"
+    ], 
+    "title": "$\\mu\\tau_\\mathrm{had}$ Channel", 
+    "x_expressions": [
+        "var0"
+    ], 
+    "x_label": "Resolution $\\sigma=x_\\mathrm{gen}-x_\\mathrm{reco}$", 
+    "y_label": "Events $\\frac{\\mathrm{d}N}{\\mathrm{d}\\sigma}$"
+}

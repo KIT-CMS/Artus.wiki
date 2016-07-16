@@ -1,0 +1,31 @@
+{
+    "filename": "labels_root", 
+    "files": [
+        "gaussians3.root"
+    ], 
+    "folders": [
+        "gaussians1", 
+        "gaussians2", 
+        "gaussians3"
+    ], 
+    "labels": [
+        "Data", 
+        "Z#rightarrow#tau#tau", 
+        "Other Bkg."
+    ], 
+    "legend": [
+        0.2, 
+        0.7, 
+        0.5, 
+        0.9
+    ], 
+    "plot_modules": [
+        "PlotRoot"
+    ], 
+    "title": "#mu#tau_{had} Channel", 
+    "x_expressions": [
+        "var0"
+    ], 
+    "x_label": "Resolution #sigma=x_{gen}-x_{reco}", 
+    "y_label": "Events #frac{dN}{d#sigma}"
+}

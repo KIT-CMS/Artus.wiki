@@ -1,10 +1,24 @@
 *This tutorial is based on the ROOT files generated in the [first step](https://github.com/artus-analysis/Artus/wiki/Tutorial-I:-Reading-ROOT-Input#create-root-files-for-testing-purposes).*
 
+# General plotting styles
+
 # Labels and legends
 
-All labeling options accept plain strings and/or Latex formulas. **In the PlotRoot the Latex syntax has to follow the special [`TLatex`](https://root.cern.ch/doc/master/classTLatex.html) rules.**
+Axis labels are set via the parameters `--x-label`/`-y-label`/`--z-label`. The title of the plot can be set with `--title`. The entries in the legend are set with `--labels`, which should take as many values as objects have to be plotted. The legend itself is controlled with `--legend`. *All labeling options accept plain strings and/or Latex formulas. Formulas must not be put in `$...$`.*
 
-# General plotting styles
+* ### PlotRoot module
+	In the PlotRoot module the Latex syntax has to follow the special [`TLatex`](https://root.cern.ch/doc/master/classTLatex.html) rules. The `--legend` parameter taks 4 values: `x_min`, `y_min`, `x_max` and `y_max`. These values range from 0 (left/bottom) to 1 (right/top of the plot boundaries). The number of columns is controlled via `--legend-cols`. The style of the markers in the legend has to be adjusted manually, see section [Markers](https://github.com/artus-analysis/Artus/wiki/Tutorial-V:-Advanced-Plotting#markers).
+	
+	```bash
+	harry.py --plot-modules PlotRoot --x-label "Resolution #sigma=x_{gen}-x_{reco}" --y-label "Events #frac{dN}{d#sigma}" --title "#mu#tau_{had} Channel" --labels Data "Z#rightarrow#tau#tau" "Other Bkg." --legend 0.2 0.7 0.5 0.9 -i gaussians3.root -f gaussians1 gaussians2 gaussians3 -x var0
+	```
+	[<img src="plots/labels_root.png" alt="plots/labels_root.png"/>](plots/labels_root.json)
+
+* ### PlotMpl module
+	```bash
+	harry.py --plot-modules PlotMpl --x-label "Resolution \$\sigma=x_\mathrm{gen}-x_\mathrm{reco}\$" --y-label "Events \$\frac{\mathrm{d}N}{\mathrm{d}\sigma}\$" --title "$\mu\tau_\mathrm{had}$ Channel" --labels Data "\$Z\rightarrow\tau\tau\$" "Other Bkg." --legend best -i gaussians3.root -f gaussians1 gaussians2 gaussians3 -x var0
+	```
+	[<img src="plots/labels_mpl.png" alt="plots/labels_mpl.png"/>](plots/labels_mpl.json)
 
 ## Markers
 
