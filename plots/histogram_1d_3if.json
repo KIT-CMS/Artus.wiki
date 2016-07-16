@@ -1,0 +1,20 @@
+{
+    "filename": "histogram_1d_3if", 
+    "files": [
+        "gaussians.root", 
+        "gaussians3.root", 
+        "gaussians1000.root"
+    ], 
+    "folders": [
+        "gaussians", 
+        "gaussians1", 
+        "gaussians"
+    ], 
+    "log_level": "debug", 
+    "plot_modules": [
+        "PlotRoot"
+    ], 
+    "x_expressions": [
+        "var0"
+    ]
+}

@@ -117,3 +117,80 @@ The single difference between the three iterations are the values of `x_expressi
 ```bash
 harry.py --log-level debug -i gaussians3.root -f gaussians1 gaussians2 gaussians3 -x var0
 ```
+
+## Simultaneous iteration over multiple parameters
+
+Now the `var0` values from one tree inside each file has to be plotted. A loop just over all files is not sufficient since the trees in the files are named differently.
+```bash
+for file in gaussians*.root; do echo "$file contains:"; get_root_file_content.py $file; echo; done
+```
+gives
+```
+gaussians.root contains:
+gaussians (TTree)
+
+gaussians1000.root contains:
+gaussians (TTree)
+
+gaussians3.root contains:
+gaussians1 (TTree)
+gaussians2 (TTree)
+gaussians3 (TTree)
+```
+The plotting command now is
+```bash
+higgsplot.py --log-level debug -i gaussians.root gaussians3.root gaussians1000.root -f gaussians gaussians1 gaussians -x var0
+```
+[<img src="plots/histogram_1d_3if.png" alt="plots/histogram_1d_3if.png" width="48%"/>](plots/histogram_1d_3if.json)
+
+Then the debug output lists again three iterations as the maximum number of elements of all parameters is 3.
+```
+Argument list expansion: InputRoot options
+	Item 0:
+		nicks -> None
+		x_expressions -> var0
+		y_expressions -> None
+		z_expressions -> None
+		x_bins -> None
+		y_bins -> None
+		z_bins -> None
+		scale_factors -> 1.0
+		files -> ['gaussians.root']
+		directories -> None
+		folders -> ['gaussians']
+		weights -> 1.0
+		friend_trees -> None
+		tree_draw_options -> 
+	Item 1:
+		nicks -> None
+		x_expressions -> var0
+		y_expressions -> None
+		z_expressions -> None
+		x_bins -> None
+		y_bins -> None
+		z_bins -> None
+		scale_factors -> 1.0
+		files -> gaussians3.root
+		directories -> None
+		folders -> ['gaussians1']
+		weights -> 1.0
+		friend_trees -> None
+		tree_draw_options -> 
+	Item 2:
+		nicks -> None
+		x_expressions -> var0
+		y_expressions -> None
+		z_expressions -> None
+		x_bins -> None
+		y_bins -> None
+		z_bins -> None
+		scale_factors -> 1.0
+		files -> gaussians1000.root
+		directories -> None
+		folders -> ['gaussians']
+		weights -> 1.0
+		friend_trees -> None
+		tree_draw_options -> 
+```
+But now both the `files` and `folders` parameters are varied. The mapping of the parameters values in each iteration follows exactly the same sequence as specified in the program arguments.
+
