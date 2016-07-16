@@ -10,9 +10,9 @@ Structure of the HarryPlotter framework. The processing of input modules is foll
 
 # Tutorials
 
-1. [Reading ROOT Input](https://github.com/artus-analysis/Artus/wiki/Tutorial-I:-Reading-ROOT-Input)
-1. [Parameter Expansions](https://github.com/artus-analysis/Artus/wiki/Tutorial-II:-Parameter-Expansions)
-1. [Analysis Modules](https://github.com/artus-analysis/Artus/wiki/Tutorial-III:-Analysis-Modules)
-1. [Plotting with ROOT and MPL](https://github.com/artus-analysis/Artus/wiki/Tutorial-IV:-Plotting-with-ROOT-and-MPL)
-1. [Advanced Plotting](https://github.com/artus-analysis/Artus/wiki/Tutorial-V:-Advanced-Plotting)
-1. [HarryPlotter in Scripts](https://github.com/artus-analysis/Artus/wiki/Tutorial-VI:-HarryPlotter-in-Scripts)
+I. [Reading ROOT Input](https://github.com/artus-analysis/Artus/wiki/Tutorial-I:-Reading-ROOT-Input)
+I. [Parameter Expansions](https://github.com/artus-analysis/Artus/wiki/Tutorial-II:-Parameter-Expansions)
+I. [Analysis Modules](https://github.com/artus-analysis/Artus/wiki/Tutorial-III:-Analysis-Modules)
+I. [Plotting with ROOT and MPL](https://github.com/artus-analysis/Artus/wiki/Tutorial-IV:-Plotting-with-ROOT-and-MPL)
+I. [Advanced Plotting](https://github.com/artus-analysis/Artus/wiki/Tutorial-V:-Advanced-Plotting)
+I. [HarryPlotter in Scripts](https://github.com/artus-analysis/Artus/wiki/Tutorial-VI:-HarryPlotter-in-Scripts)
