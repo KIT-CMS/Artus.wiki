@@ -42,6 +42,18 @@ Axis labels are set via the parameters `--x-label`/`-y-label`/`--z-label`. The t
 
 ## Lines
 
+* ### PlotRoot module
+	Lines are configured with two parameters: `--line-styles` and `--line-widths` take the values documented in the class [`TAttLine`](https://root.cern.ch/doc/master/classTAttLine.html).
+	
+	```bash
+	harry.py --plot-modules PlotRoot --line-styles 1 2 3 --line-widths 1 3 5 -m LINE --legend-markers L -i gaussians3.root -f gaussians1 -x var0 var1 var2 --legend 0.2 0.7 0.7 0.9 --labels " --line-styles 1 --line-widths 1" " --line-styles 2 --line-widths 3" " --line-styles 3 --line-widths 5"
+	```
+	[<img src="plots/lines_root.png" alt="plots/lines_root.png width="75%"/>](plots/lines_root.json)
+
+* ### PlotMpl module
+
+	TODO
+
 ## Colors
 
 ## Filling styles
