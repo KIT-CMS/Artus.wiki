@@ -56,7 +56,7 @@ Argument list expansion: InputRoot options
 ```
 As the maximum list length is 1, there is only one item to iterate (`Item 0`). The specified values, `files -> ['gaussians3.root']`, `folders -> ['gaussians1']` and `x_expressions -> var0` are recognised as expected. The values for the other parameters remain empty or, if available, at the given default value.
 
-## Iteration over only one paramter
+## Iteration over only one parameter
 
 In most cases, multiple graphs have to be shown in a single plot that differ in only one aspect. In the next example three different branches are plotted from the same tree in the same file.
 ```bash
@@ -112,4 +112,8 @@ Argument list expansion: InputRoot options
 		weights -> 1.0
 		friend_trees -> None
 		tree_draw_options -> 
+```
+The single difference between the three iterations are the values of `x_expressions`. All other list elements have been duplicated three times. Similiarly, an iteration over different trees would work.
+```bash
+harry.py --log-level debug -i gaussians3.root -f gaussians1 gaussians2 gaussians3 -x var0
 ```
