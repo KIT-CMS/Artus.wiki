@@ -33,6 +33,7 @@ In case of the most simple example
 ```bash
 harry.py --log-level debug -i gaussians3.root -f gaussians1 -x var0
 ```
+[<img src="plots/histogram_1d.png" alt="plots/histogram_1d.png" width="48%"/>](plots/histogram_1d.json)
 the following debug information is printed out.
 ```
 Argument list expansion: InputRoot options
@@ -56,3 +57,57 @@ As the maximum list length is 1, there is only one item to iterate (`Item 0`). T
 
 ## Iteration over only one paramter
 
+In most cases, multiple graphs have to be shown in a single plot that differ in only one aspect. In the next example three different branches are plotted from the same tree in the same file.
+```bash
+harry.py --log-level debug -i gaussians3.root -f gaussians1 -x var0 var1 var2
+```
+[<img src="plots/histogram_1d.png" alt="plots/histogram_1d.png" width="48%"/>](plots/histogram_1d_3x.json)
+Then the debug output lists three iterations.
+```
+Argument list expansion: InputRoot options
+	Item 0:
+		nicks -> None
+		x_expressions -> var0
+		y_expressions -> None
+		z_expressions -> None
+		x_bins -> None
+		y_bins -> None
+		z_bins -> None
+		scale_factors -> 1.0
+		files -> ['gaussians3.root']
+		directories -> None
+		folders -> ['gaussians1']
+		weights -> 1.0
+		friend_trees -> None
+		tree_draw_options -> 
+	Item 1:
+		nicks -> None
+		x_expressions -> var1
+		y_expressions -> None
+		z_expressions -> None
+		x_bins -> None
+		y_bins -> None
+		z_bins -> None
+		scale_factors -> 1.0
+		files -> ['gaussians3.root']
+		directories -> None
+		folders -> ['gaussians1']
+		weights -> 1.0
+		friend_trees -> None
+		tree_draw_options -> 
+	Item 2:
+		nicks -> None
+		x_expressions -> var2
+		y_expressions -> None
+		z_expressions -> None
+		x_bins -> None
+		y_bins -> None
+		z_bins -> None
+		scale_factors -> 1.0
+		files -> ['gaussians3.root']
+		directories -> None
+		folders -> ['gaussians1']
+		weights -> 1.0
+		friend_trees -> None
+		tree_draw_options -> 
+```

@@ -1,0 +1,18 @@
+{
+    "filename": "histogram_1d_3x", 
+    "files": [
+        "gaussians3.root"
+    ], 
+    "folders": [
+        "gaussians1"
+    ], 
+    "log_level": "debug", 
+    "plot_modules": [
+        "PlotRoot"
+    ], 
+    "x_expressions": [
+        "var0", 
+        "var1", 
+        "var2"
+    ]
+}
