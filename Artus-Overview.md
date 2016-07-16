@@ -2,7 +2,7 @@ An overview of the Artus framework is given in the publication [arXiv:1511.00852
 
 ***
 
-![figures/artus_structure.png](figures/artus_structure.png)
+<img src="figures/artus_structure.png" alt="figures/artus_structure.png" width="100%"/>
 
 Structure of an Artus analysis. The input is read by an event provider. Within the pipelines the event content is analyzed by the processors. Consumers in local pipelines write results to a common output. All parts of the analysis are configurable.
 
