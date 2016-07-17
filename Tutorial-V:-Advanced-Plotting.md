@@ -76,3 +76,14 @@ Axis labels are set via the parameters `--x-label`/`-y-label`/`--z-label`. The t
 	TODO
 
 ## Filling styles
+
+* ### PlotRoot module
+	The style of filled areas is set with the `--fill-styles` parameter, whose values are documented in the [TAttFill](https://root.cern.ch/doc/master/classTAttFill.html#F2) class.
+	```bash
+	harry.py --plot-modules PlotRoot --fill-styles 1 3001 3004 3005 -m HIST -i gaussians3.root -f gaussians1 -x var0 var1 var2 var3 --scale-factors 4 3 2 1 --labels " --fill-styles 1" " --fill-styles 3001" " --fill-styles 3004" " --fill-styles 3005" --legend-markers F --legend 0.48 0.7 0.9 0.9
+	```
+	[<img src="plots/fill_styles_root.png" alt="plots/fill_styles_root.png width="48%"/>](plots/fill_styles_root.json)
+
+* ### PlotMpl module
+
+	TODO
