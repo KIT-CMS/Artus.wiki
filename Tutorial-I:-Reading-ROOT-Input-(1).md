@@ -50,7 +50,7 @@ Similar tools can be easily added. Get inspired by looking at the code of these 
 
 *The examples here are based on the testing files generated [above](#create-testing-root-file).*
 
-The default input module of HarryPlotter (`InputRoot`) is able to read in data from ROOT trees as well as every other drawable ROOT object (e.g. histograms, graphs and functions). Two arguments are important to specify the input: `-i` and `-f`. The first takes the input ROOT file(s) and the second the folder(s)/path(s) inside the ROOT file pointing either to a `TDirectory` containing drawable objects or to a `TTree` object.
+The default input module of HarryPlotter (`InputRoot`) is able to read in data from ROOT trees as well as every other drawable ROOT object (e.g. histograms, graphs and functions). Two arguments are important to specify the input: `-i` and `-f`. The first takes the input ROOT file(s) and the second the folder(s)/path(s) inside the ROOT file pointing either to a `TDirectory` containing drawable objects or to a `TTree` object. This part of the tutorial focusses the options related to a single input. Explanations about multiple inputs are given in [part 2](https://github.com/artus-analysis/Artus/wiki/Tutorial-III:-Reading-ROOT-Input-(2)).
 
 ## Trees as input
 
@@ -139,23 +139,3 @@ Some examples:
 	```
 	[<img src="plots/graph.png" alt="plots/graph.png" width="48%"/>](plots/graph.json)
 	[<img src="plots/graph_errors.png" alt="plots/graph_errors.png" width="48%"/>](plots/graph_errors.json)
-
-### Fill multiple histograms from diffent inputs
-
-* #### Different files
-	```bash
-	harry.py -i gaussians.root gaussians1000.root -f gaussians -x var0
-	```
-	[<img src="plots/histograms_2files.png" alt="plots/histograms_2files.png" width="48%"/>](plots/histograms_2files.json)
-
-* #### Different trees
-	```bash
-	harry.py -i gaussians3.root -f gaussians1 gaussians2 -x var0
-	```
-	[<img src="plots/histograms_2trees.png" alt="plots/histograms_2trees.png" width="48%"/>](plots/histograms_2trees.json)
-
-* #### Different branches
-	```bash
-	harry.py -i gaussians3.root -f gaussians1 -x var0 var1
-	```
-	[<img src="plots/histograms_2branches.png" alt="plots/histograms_2branches.png" width="48%"/>](plots/histograms_2branches.json)
