@@ -1,0 +1,25 @@
+{
+    "colormap": true, 
+    "colors": [
+        "1"
+    ], 
+    "filename": "colormap_1_root", 
+    "files": [
+        "gaussians3.root"
+    ], 
+    "folders": [
+        "gaussians1"
+    ], 
+    "markers": [
+        "COLZ"
+    ], 
+    "plot_modules": [
+        "PlotRoot"
+    ], 
+    "x_expressions": [
+        "var0"
+    ], 
+    "y_expressions": [
+        "var1"
+    ]
+}

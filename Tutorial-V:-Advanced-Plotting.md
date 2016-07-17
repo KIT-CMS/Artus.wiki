@@ -56,6 +56,23 @@ Axis labels are set via the parameters `--x-label`/`-y-label`/`--z-label`. The t
 
 ## Colors
 
-## Filling styles
+* ### PlotRoot module
+	Colors are configured the `--colors` parameter, which takes the values documented in the color wheel of the class [`TColors`](https://root.cern.ch/doc/master/classTColor.html#C02). Additionally, the format `#RRGGBB` is supported. In case of histograms, two values per parameter separated by a whitespace character can be evaluated. The first denotes the colors of the edges and second the one of the filled area.
+	```bash
+	harry.py --plot-modules PlotRoot --colors 1 3 "#22FFFF" "#FF0022 kRed-10" -m E LINE HIST HIST -i gaussians3.root -f gaussians1 -x var0 --scale-factors 1.0 0.8 0.6 0.4 --labels " --colors 1" " --colors 3" " --colors \"#22FFFF\"" " --colors \"#FF0022 kRed-10\"" --legend-markers ELP L F F --legend 0.2 0.63 0.8 0.9
+	```
+	[<img src="plots/colors_root.png" alt="plots/colors_root.png width="75%"/>](plots/colors_root.json)
+	
+	Multidimensional plots are usually drawn with a colormap. The settings for colormaps are also read from the `--colors` parameter, but only after specifying `--colormap`, which does not take any parameter. The color can then either be a [predefined ROOT color palette](https://root.cern.ch/doc/master/classTColor.html#C05) or a list of colors (again separated by whitespace characters), of which a color mapping should be contructed. The full value range is then split equally between the specified colors.
+	```bash
+	harry.py --plot-modules PlotRoot --colormap --colors 1 -i gaussians3.root -f gaussians1 -x var0 -y var1 -m COLZ
+	harry.py --plot-modules PlotRoot --colormap --colors "kRed kGreen kBlue" -i gaussians3.root -f gaussians1 -x var0 -y var1 -m COLZ
+	```
+	[<img src="plots/colormap_1_root.png" alt="plots/colormap_1_root.png width="48%"/>](plots/colormap_1_root.json)
+	[<img src="plots/colormap_2_root.png" alt="plots/colormap_2_root.png width="48%"/>](plots/colormap_2_root.json)
 
-# Legends
+* ### PlotMpl module
+
+	TODO
+
+## Filling styles
