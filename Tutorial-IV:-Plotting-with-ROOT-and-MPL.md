@@ -24,13 +24,23 @@ There are three important plotting modules in HarryPlotter: `PlotRoot`, `PlotMpl
 	[<img src="plots/histogram_1d_line_root.png" alt="plots/histogram_1d_line_root.png" width="48%"/>](plots/histogram_1d_line_root.json)
 	[<img src="plots/histogram_1d_line_mpl.png" alt="plots/histogram_1d_line_mpl.png" width="48%"/>](plots/histogram_1d_line_mpl.json)
 
-* ### Histogram with points and error bars
+* ### 1D histogram with points and error bars
 	```bash
 	harry.py --plot-modules PlotRoot -m E -i gaussians3.root -f gaussians1 -x var0
 	harry.py --plot-modules PlotMpl -m o -i gaussians3.root -f gaussians1 -x var0
 	```
 	[<img src="plots/histogram_1d_errorbar_root.png" alt="plots/histogram_1d_errorbar_root.png" width="48%"/>](plots/histogram_1d_errorbar_root.json)
 	[<img src="plots/histogram_1d_errorbar_mpl.png" alt="plots/histogram_1d_errorbar_mpl.png" width="48%"/>](plots/histogram_1d_errorbar_mpl.json)
+
+* ### Stacking of 1D histograms
+	Stacking of histograms is controlled via the option `--stacks`, *which is a plotting and not an input option*. For each object to be plotted it takes an arbitrary string naming the stack(s). Objects with the same stack name are stacked. This option is independent of the actual plotting backend, namely `PlotRoot` and `PlotMpl`.
+	
+	```bash
+	harry.py --stacks stack1 stack1 stack1 stack2 stack3 -i gaussians3.root -f gaussians1 -x var0 --scale-factors 0.5 0.3 0.2 1.0 0.4 --plot-modules PlotRoot -m HIST HIST HIST E LINE --labels "Scale 0.5" "Scale 0.3" "Scale 0.2" "Scale 1.0" "Scale 0.4" --legend-markers F F F ELP L --legend 0.2 0.6 0.5 0.9
+	harry.py --stacks stack1 stack1 stack1 stack2 stack3 -i gaussians3.root -f gaussians1 -x var0 --scale-factors 0.5 0.3 0.2 1.0 0.4 --plot-modules PlotMpl -m bar bar bar o o --labels "Scale 0.5" "Scale 0.3" "Scale 0.2" "Scale 1.0" "Scale 0.4" --legend best
+	```
+	[<img src="plots/histograms_1d_stack_root.png" alt="plots/histograms_1d_stack_root.png" width="48%"/>](plots/histograms_1d_stack_root.json)
+	[<img src="plots/histograms_1d_stack_mpl.png" alt="plots/histograms_1d_stack_mpl.png" width="48%"/>](plots/histograms_1d_stack_mpl.json)
 
 * ### 2D histograms
 	```bash

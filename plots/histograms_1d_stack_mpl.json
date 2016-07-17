@@ -1,0 +1,44 @@
+{
+    "filename": "histograms_1d_stack_mpl", 
+    "files": [
+        "gaussians3.root"
+    ], 
+    "folders": [
+        "gaussians1"
+    ], 
+    "labels": [
+        "Scale 0.5", 
+        "Scale 0.3", 
+        "Scale 0.2", 
+        "Scale 1.0", 
+        "Scale 0.4"
+    ], 
+    "legend": "best", 
+    "markers": [
+        "bar", 
+        "bar", 
+        "bar", 
+        "o", 
+        "o"
+    ], 
+    "plot_modules": [
+        "PlotMpl"
+    ], 
+    "scale_factors": [
+        "0.5", 
+        "0.3", 
+        "0.2", 
+        "1.0", 
+        "0.4"
+    ], 
+    "stacks": [
+        "stack1", 
+        "stack1", 
+        "stack1", 
+        "stack2", 
+        "stack3"
+    ], 
+    "x_expressions": [
+        "var0"
+    ]
+}

@@ -1,0 +1,56 @@
+{
+    "filename": "histograms_1d_stack_root", 
+    "files": [
+        "gaussians3.root"
+    ], 
+    "folders": [
+        "gaussians1"
+    ], 
+    "labels": [
+        "Scale 0.5", 
+        "Scale 0.3", 
+        "Scale 0.2", 
+        "Scale 1.0", 
+        "Scale 0.4"
+    ], 
+    "legend": [
+        0.2, 
+        0.6, 
+        0.5, 
+        0.9
+    ], 
+    "legend_markers": [
+        "F", 
+        "F", 
+        "F", 
+        "ELP", 
+        "L"
+    ], 
+    "markers": [
+        "HIST", 
+        "HIST", 
+        "HIST", 
+        "E", 
+        "LINE"
+    ], 
+    "plot_modules": [
+        "PlotRoot"
+    ], 
+    "scale_factors": [
+        "0.5", 
+        "0.3", 
+        "0.2", 
+        "1.0", 
+        "0.4"
+    ], 
+    "stacks": [
+        "stack1", 
+        "stack1", 
+        "stack1", 
+        "stack2", 
+        "stack3"
+    ], 
+    "x_expressions": [
+        "var0"
+    ]
+}
