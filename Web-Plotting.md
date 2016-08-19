@@ -8,7 +8,7 @@ The functionallity is used via the `--www` argument of HarryPlotter. The link to
 
 **Note 1**: If your CERN username is different from the username in your working environment (NAF, RWTH, EKP...), then you need to set the variable `HARRY_REMOTE_USER` to be your CERN user name:
 ```bash
-export $HARRY_REMOTE_USER = your-cern-username
+export $HARRY_REMOTE_USER=your-cern-username
 ```
 Do it before running the [ini_KITHiggsToTauTauAnalysis.sh](https://github.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/blob/master/scripts/ini_KITHiggsToTauTauAnalysis.sh) script to setup your working environment.
 
