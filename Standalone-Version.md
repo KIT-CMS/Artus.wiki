@@ -1,4 +1,4 @@
-# Checkout
+# Sparse Checkout
 
 Not the complete Artus repository needs to be checked out. A sparce checkout of the relevant sub-packages is sufficient. To do the checkout in the current directory, do the following steps.
 ```bash
