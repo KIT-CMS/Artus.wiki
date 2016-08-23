@@ -4,6 +4,7 @@ Not the complete Artus repository needs to be checked out. A sparce checkout of 
 ```bash
 wget https://raw.githubusercontent.com/artus-analysis/Artus/master/HarryPlotter/scripts/harry_sparce_checkout.sh
 ./harry_sparce_checkout.sh
+rm harry_sparce_checkout.sh
 ```
 
 # Initialisation
