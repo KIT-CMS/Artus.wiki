@@ -9,7 +9,7 @@ rm harry_sparse_checkout.sh
 
 # Initialisation
 
-In order to setup HarryPlotter, execute the following command in every shell, where you want to use it.
+In order to setup HarryPlotter, execute the following commands in every shell, where you want to use it.
 ```bash
 source <path/to/>Artus/Configuration/scripts/ini_artus_python_standalone.sh
 source <path/to/>Artus/HarryPlotter/scripts/ini_harry.sh
