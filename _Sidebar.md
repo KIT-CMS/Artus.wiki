@@ -11,8 +11,6 @@
 
 # [HarryPlotter](https://github.com/artus-analysis/Artus/wiki/HarryPlotter-Overview)
 
-- [Adding New HarryPlotter Modules](https://github.com/artus-analysis/Artus/wiki/Adding-New-HarryPlotter-Modules)
-- [Web Plotting](https://github.com/artus-analysis/Artus/wiki/Web-Plotting)
 - [Tutorial I: Reading ROOT Input](https://github.com/artus-analysis/Artus/wiki/Tutorial-I:-Reading-ROOT-Input-(1))
 - [Tutorial II: Parameter Expansions](https://github.com/artus-analysis/Artus/wiki/Tutorial-II:-Parameter-Expansions)
 - [Tutorial III: Reading ROOT Input](https://github.com/artus-analysis/Artus/wiki/Tutorial-III:-Reading-ROOT-Input-(2))
@@ -20,3 +18,9 @@
 - [Tutorial V: Plotting with ROOT and MPL](https://github.com/artus-analysis/Artus/wiki/Tutorial-V:-Plotting-with-ROOT-and-MPL)
 - [Tutorial VI: Advanced Plotting](https://github.com/artus-analysis/Artus/wiki/Tutorial-VI:-Advanced-Plotting)
 - [Tutorial VII: HarryPlotter in Scripts](https://github.com/artus-analysis/Artus/wiki/Tutorial-VII:-HarryPlotter-in-Scripts)
+
+***
+
+- [Adding New HarryPlotter Modules](https://github.com/artus-analysis/Artus/wiki/Adding-New-HarryPlotter-Modules)
+- [Web Plotting](https://github.com/artus-analysis/Artus/wiki/Web-Plotting)
+- [Stand-alone Version](https://github.com/artus-analysis/Artus/wiki/Standalone-Version)
