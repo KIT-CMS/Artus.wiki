@@ -23,4 +23,4 @@
 
 - [Adding New HarryPlotter Modules](https://github.com/artus-analysis/Artus/wiki/Adding-New-HarryPlotter-Modules)
 - [Web Plotting](https://github.com/artus-analysis/Artus/wiki/Web-Plotting)
-- [Stand-alone Version](https://github.com/artus-analysis/Artus/wiki/Standalone-Version)
+- [Stand-alone Version](https://github.com/artus-analysis/Artus/wiki/Standalone-Version-of-HarryPlotter)
