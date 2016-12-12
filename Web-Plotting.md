@@ -17,3 +17,9 @@ Do it before running the [ini_KITHiggsToTauTauAnalysis.sh](https://github.com/cm
 export HARRY_USERPC=your-machine.rwth-aachen.de
 ```
 As for the `HARRY_REMOTE_USER`, do it before running the [ini_KITHiggsToTauTauAnalysis.sh](https://github.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/blob/master/scripts/ini_KITHiggsToTauTauAnalysis.sh) script.
+
+Don't forget for each shell to call 
+```
+web_plotting_no_passwd
+```
+and enter the cern password
