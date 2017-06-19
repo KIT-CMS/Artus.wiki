@@ -12,7 +12,7 @@ Axis labels are set via the parameters `--x-label`/`-y-label`/`--z-label`. The t
 	```bash
 	harry.py --plot-modules PlotRoot --x-label "Resolution #sigma=x_{gen}-x_{reco}" --y-label "Events #frac{dN}{d#sigma}" --title "#mu#tau_{had} Channel" --labels Data "Z#rightarrow#tau#tau" "Other Bkg." --legend 0.2 0.7 0.5 0.9 -i gaussians3.root -f gaussians1 gaussians2 gaussians3 -x var0
 	```
-	[<img src="plots/labels_root.png" alt="plots/labels_root.png width="75%"/>](plots/labels_root.json)
+	[<img src="plots/labels_root.png" alt="plots/labels_root.png" />](plots/labels_root.json)
 
 * ### PlotMpl module
 	```bash
