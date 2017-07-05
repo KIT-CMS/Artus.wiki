@@ -1,17 +1,32 @@
 HarryPlotter can publish plots in a web gallery.
 
-First you need to make sure to have write access via ssh/scp to a webspace. Before you can create the website go on lxplus and make sure you have created a directory called `www` in /afs/cern.ch/user/initial/username/. This directory has to be made readable with a browser which also has to be done on lxplus. Follow the steps outlined [here](https://espace.cern.ch/webservices-help/websitemanagement/ConfiguringAFSSites/Pages/PermissionsforyourAFSfolder.aspx). `webDirectoryRoot` refers to the top folder of your webspace which is `www` in this case. If you also want people (including yourself) to be able to browse the directory within the browser, do what's written [here](https://espace.cern.ch/webservices-help/websitemanagement/ConfiguringAFSSites/Pages/DirectoryBrowsingforAFSsites.aspx) as well. Now, you can create your website.
-CERN users can for example create a CERN web site [here](https://webservices.web.cern.ch/webservices/Services/CreateNewSite/Default.aspx) (choose *AFS folder* as *Site type*). Supply the link of your `www` folder for creating your website.
+## Setting up EOS website
 
-This functionallity is configured by a set of environment variables or via the `--www-...` arguments of HarryPlotter. The defaults defined in [ini_harry_cmssw.sh](https://github.com/artus-analysis/Artus/blob/master/HarryPlotter/scripts/ini_harry_cmssw.sh) should already work for most users.
+First you need to make sure to have access to [CERNBox](https://cernbox.cern.ch/). Before you can create the website you should follow [these](https://cernbox.web.cern.ch/cernbox/en/web/personal_website_content.html#create_personal_space) steps on how to set up the required directory called `www`. If you also want people (including yourself) to be able to browse the directory within the browser, create a file called `.htaccess` and put it in your `www` folder. This file should contain the line `Options +Indexes`. Now, you can create your website.
+CERN users can for example create a CERN web site [here](https://webservices.web.cern.ch/webservices/Services/CreateNewSite/Default.aspx) (choose *EOS folder* as *Site type*). Supply the link of your `www` folder for creating your website.
 
-The functionallity is used via the `--www` argument of HarryPlotter. The link to the created gallery is printed after all files are copied.
+## Moving from AFS to EOS
+
+If you currently have an AFS website, you first need to set up a new `www` folder using CERNBox as described above. To copy the contents that are already hosted in your AFS webspace, use:
+```
+rsync -av /afs/cern.ch/user/<initial>/<username>/www/* /eos/user/<initial>/<username>/www/
+```
+If you first want to make sure if everything will work fine on the new EOS website, go [here](https://webservices.web.cern.ch/webservices/Services/CreateNewSite/Default.aspx) and create a new EOS test site.
+
+Once HarryPlotter is updated to upload plots into the EOS webspace, there will be instructions here on how to turn your current AFS website into EOS.
+If your test site works fine and you want to turn your AFS website into EOS, go [here](https://webservices.web.cern.ch/webservices/Services/ManageSite/) and select your AFS website. In the toolbox on the left you are given the option to `Move to EOS`.
+
+## Using HarryPlotter's web-plotting
+
+This functionality is configured by a set of environment variables or via the `--www-...` arguments of HarryPlotter. The defaults defined in [ini_harry_cmssw.sh](https://github.com/artus-analysis/Artus/blob/master/HarryPlotter/scripts/ini_harry_cmssw.sh) should already work for most users.
+
+The functionality is used via the `--www` argument of HarryPlotter. The link to the created gallery is printed after all files are copied.
 
 **Note 1**: If your CERN username is different from the username in your working environment (NAF, RWTH, EKP...), then you need to set the variable `HARRY_REMOTE_USER` to be your CERN user name:
 ```bash
 export HARRY_REMOTE_USER=your-cern-username
 ```
-Do it before running the [ini_KITHiggsToTauTauAnalysis.sh](https://github.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/blob/master/scripts/ini_KITHiggsToTauTauAnalysis.sh) script to setup your working environment.
+Do it before running the [ini_KITHiggsToTauTauAnalysis.sh](https://github.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/blob/master/scripts/ini_KITHiggsToTauTauAnalysis.sh) script to set up your working environment.
 
 **Note 2**: If you work in Aachen, also set the variable `HARRY_USERPC` manually:
 ```bash
@@ -23,4 +38,4 @@ Don't forget for each shell to call
 ```
 web_plotting_no_passwd
 ```
-and enter the cern password
+and enter the CERN password.
