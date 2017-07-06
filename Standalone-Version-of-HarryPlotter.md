@@ -14,3 +14,4 @@ In order to setup HarryPlotter, execute the following commands in every shell, w
 source <path/to/>Artus/Configuration/scripts/ini_artus_python_standalone.sh
 source <path/to/>Artus/HarryPlotter/scripts/ini_harry.sh
 ```
+ROOT needs to be set up for using HarryPlotter.
