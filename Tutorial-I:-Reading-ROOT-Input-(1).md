@@ -50,7 +50,7 @@ Similar tools can be easily added. Get inspired by looking at the code of these 
 
 *The examples here are based on the testing files generated [above](#create-testing-root-file).*
 
-The default input module of HarryPlotter (`InputRoot`) is able to read in data from ROOT trees as well as every other drawable ROOT object (e.g. histograms, graphs and functions). Two arguments are important to specify the input: `-i` and `-f`. The first takes the input ROOT file(s) and the second the folder(s)/path(s) inside the ROOT file pointing either to a `TDirectory` containing drawable objects or to a `TTree` object. This part of the tutorial focusses the options related to a single input. Explanations about multiple inputs are given in [part 2](https://github.com/artus-analysis/Artus/wiki/Tutorial-III:-Reading-ROOT-Input-(2)).
+The default input module of HarryPlotter (`InputRoot`) is able to read in data from ROOT trees as well as every other drawable ROOT object (e.g. histograms, graphs and functions). Two arguments are important to specify the input: `-i` and `-f`. The first takes the input ROOT file(s) and the second the folder(s)/path(s) inside the ROOT file pointing either to a `TDirectory` containing drawable objects or to a `TTree` object. This part of the tutorial focusses the options related to a single input. Explanations about multiple inputs are given in [part 2](https://github.com/KIT-CMS/Artus/wiki/Tutorial-III:-Reading-ROOT-Input-(2)).
 
 ## Trees as input
 

@@ -1,4 +1,4 @@
-*This tutorial is based on the ROOT files generated in the [first step](https://github.com/artus-analysis/Artus/wiki/Tutorial-I:-Reading-ROOT-Input-(1)#create-root-files-for-testing-purposes).*
+*This tutorial is based on the ROOT files generated in the [first step](https://github.com/KIT-CMS/Artus/wiki/Tutorial-I:-Reading-ROOT-Input-(1)#create-root-files-for-testing-purposes).*
 
 Many parameters of HarryPlotter take lists of multiple elements as values, where the number of elements is not restricted. Two examples: Most of the parameters of the `InputRoot` module take as many elements as values as input objects have to be read in. Similarly, most of the plotting settings in the plot modules, e.g. `PlotRoot` take as many elements as values as objects have to be plotted. The `--help` option indicates clearly these list-type parameters by listing multiple possible values. The long forms of the parameter names also should contain the plural-"s".
 
@@ -7,11 +7,11 @@ HarryPlotter has to ensure, that all list that belong together, have the same nu
 harry.py --help | grep "Input options" -A 75
 ```
 
-In case the specified parameter values do not match in terms of list length, HappyPlotter expands the shorter lists to match the size of the longest list. These expansions are performed by the function [`Processor.prepare_list_args`](https://github.com/artus-analysis/Artus/blob/master/HarryPlotter/python/processor.py#L42-L81), which provides extensive debug output for all steps and prints warnings in case something unintentionally might occur. Therefore all expansions can be found by [searching for calls of these function](https://github.com/artus-analysis/Artus/search?utf8=%E2%9C%93&q=prepare_list_args).
+In case the specified parameter values do not match in terms of list length, HappyPlotter expands the shorter lists to match the size of the longest list. These expansions are performed by the function [`Processor.prepare_list_args`](https://github.com/KIT-CMS/Artus/blob/master/HarryPlotter/python/processor.py#L42-L81), which provides extensive debug output for all steps and prints warnings in case something unintentionally might occur. Therefore all expansions can be found by [searching for calls of these function](https://github.com/KIT-CMS/Artus/search?utf8=%E2%9C%93&q=prepare_list_args).
 
 # Example: expansion in InputRoot
 
-[In the `InputRoot` module all list-type parameters regarding the inputs are expanded](https://github.com/artus-analysis/Artus/blob/master/HarryPlotter/python/input_modules/inputroot.py#L79):
+[In the `InputRoot` module all list-type parameters regarding the inputs are expanded](https://github.com/KIT-CMS/Artus/blob/master/HarryPlotter/python/input_modules/inputroot.py#L79):
 * `nicks`
 * `directories`
 * `files`

@@ -2,7 +2,7 @@
 
 Not the complete Artus repository needs to be checked out. A sparce checkout of the relevant sub-packages is sufficient. To do the checkout in the current directory, do the following steps.
 ```bash
-wget https://raw.githubusercontent.com/artus-analysis/Artus/master/HarryPlotter/scripts/harry_sparse_checkout.sh
+wget https://raw.githubusercontent.com/KIT-CMS/Artus/master/HarryPlotter/scripts/harry_sparse_checkout.sh
 bash harry_sparse_checkout.sh
 rm harry_sparse_checkout.sh
 ```

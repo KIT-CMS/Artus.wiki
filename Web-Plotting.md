@@ -17,7 +17,7 @@ Once HarryPlotter is updated to upload plots into the EOS webspace, there will b
 
 ## Using HarryPlotter's web-plotting
 
-This functionality is configured by a set of environment variables or via the `--www-...` arguments of HarryPlotter. The defaults defined in [ini_harry_cmssw.sh](https://github.com/artus-analysis/Artus/blob/master/HarryPlotter/scripts/ini_harry_cmssw.sh) should already work for most users.
+This functionality is configured by a set of environment variables or via the `--www-...` arguments of HarryPlotter. The defaults defined in [ini_harry_cmssw.sh](https://github.com/KIT-CMS/Artus/blob/master/HarryPlotter/scripts/ini_harry_cmssw.sh) should already work for most users.
 
 The functionality is used via the `--www` argument of HarryPlotter. The link to the created gallery is printed after all files are copied.
 
